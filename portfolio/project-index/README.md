@@ -6,9 +6,9 @@
 |---|---|---|
 | CRM 포트폴리오 | [웹 포트폴리오 안내](../salesforce-mc-crm/README.md#웹-포트폴리오) | 대표 프로젝트 3개와 Not Sent 가상 검증, 배포 ZIP |
 | CRM 기획 | [CRM LOOP](https://github.com/jhheo51-arch/crm-loop) | 공개 거래 자료의 대상 선정과 미발송 비교군 설계 |
-| Salesforce CRM | [TOGO 현대오토에버](https://jhheo51-arch.github.io/togo-hyundaiautoever/?v=20261208-3) | 가상 고객 자료로 캠페인 발송 전 검수, 시승 안내 명단 대조와 법인별 규칙 변경 영향 확인 |
+| Salesforce CRM | [TOGO 현대오토에버](https://jhheo51-arch.github.io/togo-hyundai-autoever/?v=20261208-3) | 가상 고객 자료로 캠페인 발송 전 검수, 시승 안내 명단 대조와 법인별 규칙 변경 영향 확인 |
 | Salesforce CRM | [Aurora Owners 360](https://github.com/jhheo51-arch/aurora-owners-360) | 가상 고객센터의 기록 연결과 안전 VOC 이관 규칙 |
-| SQL과 Salesforce 학습 | [SQL Study Room](https://jhheo51-arch.github.io/togo-hyundaiautoever/crm-sql-lab/learning-room/dist/) ([crm-sql-lab 교재](https://github.com/jhheo51-arch/togo-hyundaiautoever/tree/master/crm-sql-lab)) | TOGO 저장소 안에서 가상 데이터로 직접 풀이, 새 데이터 재도전과 결과 저장을 연습하는 개인 학습실 |
+| SQL과 Salesforce 학습 | [SQL Study Room](https://jhheo51-arch.github.io/togo-hyundai-autoever/crm-sql-lab/learning-room/dist/) ([crm-sql-lab 교재](https://github.com/jhheo51-arch/togo-hyundai-autoever/tree/master/crm-sql-lab)) | TOGO 저장소 안에서 가상 데이터로 직접 풀이, 새 데이터 재도전과 결과 저장을 연습하는 개인 학습실 |
 | A/B 실험 설계 | [A/B Test](https://github.com/jhheo51-arch/AB-Test) | CRM 실험 전자책과 합성 시승 자료로 실험 결과를 해석하고 확대 여부 판단 |
 | A/B 실험 설계 | [정기 점검 재방문 실습](../salesforce-mc-crm/service_revisit_demo/) | 합성 자료의 방문 완료 차이와 전면 적용 보류 근거 |
 | 서비스 기획 | [MEMOIVE](https://github.com/jhheo51-arch/memoive) | 외부 의견을 읽고 북극성 지표를 바꾼 이유와 배포 화면 |

@@ -36,7 +36,7 @@
     <tr>
       <td>
         <strong>고객 경험과 CRM</strong><br>
-        <a href="https://jhheo51-arch.github.io/togo-hyundaiautoever/?v=20261208-3">TOGO 현대오토에버</a> &ensp;
+        <a href="https://jhheo51-arch.github.io/togo-hyundai-autoever/?v=20261208-3">TOGO 현대오토에버</a> &ensp;
         <a href="https://github.com/jhheo51-arch/aurora-owners-360/blob/main/docs/CASE-SAFETY-VOC.md" aria-label="Aurora Owners 360">Aurora&nbsp;Owners&nbsp;360</a> &ensp;
         <a href="https://github.com/jhheo51-arch/VoC-Lens" aria-label="VoC Lens">VoC&nbsp;Lens</a> &ensp;
         <a href="https://jhheo51-arch.github.io/jhheo51-arch/lead-poc.html" aria-label="Lead 객체 생성 PoC">Lead&nbsp;객&#8288;체&nbsp;생&#8288;성&nbsp;PoC</a> &ensp;
@@ -63,7 +63,7 @@
     <tr>
       <td>
         <strong>데이터와 실험</strong><br>
-        <a href="https://jhheo51-arch.github.io/togo-hyundaiautoever/crm-sql-lab/learning-room/dist/" aria-label="SQL Study Room 학습실">SQL&nbsp;Study&nbsp;Room</a> (<a href="https://github.com/jhheo51-arch/togo-hyundaiautoever/tree/master/crm-sql-lab" aria-label="crm-sql-lab 교재">교재</a>) &ensp;
+        <a href="https://jhheo51-arch.github.io/togo-hyundai-autoever/crm-sql-lab/learning-room/dist/" aria-label="SQL Study Room 학습실">SQL&nbsp;Study&nbsp;Room</a> (<a href="https://github.com/jhheo51-arch/togo-hyundai-autoever/tree/master/crm-sql-lab" aria-label="crm-sql-lab 교재">교재</a>) &ensp;
         <a href="https://github.com/jhheo51-arch/AB-Test">A/B Test</a> &ensp;
         <a href="https://github.com/jhheo51-arch/yeouido-footfall">여의도 유동인구 분석</a> &ensp;
         <a href="https://github.com/jhheo51-arch/crm-loop/blob/main/docs/CASE-REVISIT-DECISION.md" aria-label="CRM LOOP">CRM&nbsp;LOOP</a> &ensp;
