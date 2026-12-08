@@ -10,6 +10,7 @@
     * { box-sizing: border-box; }
     body { margin: 0 auto; max-width: 58rem; padding: .8rem 1rem 1.4rem; background: #f7faf7; color: var(--ink); font: 1rem/1.5 var(--portfolio-font); }
     header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .2rem 1rem; margin-bottom: .6rem; }
+    header nav { display: flex; flex-wrap: wrap; gap: 0 1rem; }
     h1 { margin: 0; font-size: clamp(1.75rem, 4vw, 2.4rem); letter-spacing: -.04em; }
     main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
     section { min-width: 0; padding: .55rem .75rem; background: #fff; border: 1px solid var(--line); border-radius: .65rem; }
@@ -27,7 +28,10 @@
 <body>
   <header>
     <h1>작업 지도</h1>
-    <a href="https://github.com/jhheo51-arch#작업-지도">GitHub 프로필</a>
+    <nav aria-label="관련 사이트">
+      <a href="https://github.com/jhheo51-arch#작업-지도">GitHub 프로필</a>
+      <a href="https://jaehyeokheo.com/">개인 사이트</a>
+    </nav>
   </header>
   <main>
     <section aria-labelledby="area-0">
