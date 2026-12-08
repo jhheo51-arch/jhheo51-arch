@@ -63,12 +63,14 @@
     <tr>
       <td>
         <strong>데이터와 실험</strong><br>
+        <a href="https://jhheo51-arch.github.io/togo-hyundaiautoever/crm-sql-lab/learning-room/dist/" aria-label="SQL Study Room 학습실">SQL&nbsp;Study&nbsp;Room</a> (<a href="https://github.com/jhheo51-arch/togo-hyundaiautoever/tree/master/crm-sql-lab" aria-label="crm-sql-lab 교재">교재</a>) &ensp;
         <a href="https://github.com/jhheo51-arch/AB-Test">A/B Test</a> &ensp;
         <a href="https://github.com/jhheo51-arch/yeouido-footfall">여의도 유동인구 분석</a> &ensp;
         <a href="https://github.com/jhheo51-arch/crm-loop/blob/main/docs/CASE-REVISIT-DECISION.md" aria-label="CRM LOOP">CRM&nbsp;LOOP</a> &ensp;
         <a href="https://github.com/jhheo51-arch/jhheo51-arch/blob/main/portfolio/salesforce-mc-crm/service_revisit_demo/README.md" aria-label="A/B 합성 실습">A&#8288;/&#8288;B&nbsp;합&#8288;성&nbsp;실&#8288;습</a> &ensp;
         <a href="https://github.com/jhheo51-arch/irp-growth-radar" aria-label="IRP 계좌 성장 레이더">IRP&nbsp;계&#8288;좌&nbsp;성&#8288;장&nbsp;레&#8288;이&#8288;더</a> &ensp;
-        <a href="https://mood-radar.vercel.app/?v=pey3E47eSc8&amp;t=150" aria-label="Mood - radar">Mood&nbsp;&#8288;-&#8288;&nbsp;radar</a>
+        <a href="https://mood-radar.vercel.app/?v=pey3E47eSc8&amp;t=150" aria-label="Mood - radar">Mood&nbsp;&#8288;-&#8288;&nbsp;radar</a><br>
+        <sub>SQL Study Room은 TOGO 저장소 안의 가상 데이터 SQL, SOQL과 Apex 개인 학습실입니다.</sub>
       </td>
     </tr>
   </tbody>
