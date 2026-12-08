@@ -18,16 +18,6 @@
 
 **문제 정의 → 가설 → 반례 탐색 → 검증 → 판단**
 
-## CRM 마케팅 사례 먼저 보기
-
-| 프로젝트 | 직접 정한 판단과 확인할 결과 |
-|---|---|
-| [CRM LOOP](https://github.com/jhheo51-arch/crm-loop) | 대표작. 재방문 캠페인 대상과 제외 이유, 최초 배정군의 90일 관찰, 문화축제 연계 모의 안내와 확대 판단 기록 |
-| [NEXT CUP](https://github.com/jhheo51-arch/next-cup-ai-portfolio) | 메뉴 알림 수신 여부별 재조회, 방문 의향과 모의 방문을 구분하고 중복 방문 코드와 관찰 중 고객 처리 |
-| [IRP 계좌 성장 레이더](https://github.com/jhheo51-arch/irp-growth-radar) | 리포트 조회부터 모의 추가 납입까지의 단계별 고유 고객 수, 전환율과 후속 안내 판단 |
-
-공개 자료 분석과 가상 고객의 기능 검증을 구분했습니다. 실제 발송에 따른 매출 증가, 실제 매장 방문 증가나 납입 전환 개선을 입증한 실적은 아닙니다.
-
 ## 작업 지도
 
 <table width="100%">
@@ -35,6 +25,7 @@
     <tr>
       <td>
         <strong>서비스와 콘텐츠</strong><br>
+        <a href="https://github.com/jhheo51-arch/next-cup-ai-portfolio">NEXT CUP</a> &ensp;
         <a href="https://github.com/jhheo51-arch/memoive/blob/main/docs/CASE-RETURN-TO-RECORD.md" aria-label="MEMOIVE">MEMOIVE</a> &ensp;
         <a href="https://github.com/jhheo51-arch/saeroki" aria-label="새록이">새&#8288;록&#8288;이</a> &ensp;
         <a href="https://github.com/jhheo51-arch/trend-to-trust" aria-label="Trend to Trust">Trend&nbsp;to&nbsp;Trust</a> &ensp;
@@ -45,6 +36,7 @@
     <tr>
       <td>
         <strong>고객 경험과 CRM</strong><br>
+        <a href="https://jhheo51-arch.github.io/togo-hyundaiautoever/?v=20261208-3">TOGO 현대오토에버</a> &ensp;
         <a href="https://github.com/jhheo51-arch/aurora-owners-360/blob/main/docs/CASE-SAFETY-VOC.md" aria-label="Aurora Owners 360">Aurora&nbsp;Owners&nbsp;360</a> &ensp;
         <a href="https://github.com/jhheo51-arch/VoC-Lens" aria-label="VoC Lens">VoC&nbsp;Lens</a> &ensp;
         <a href="https://jhheo51-arch.github.io/jhheo51-arch/lead-poc.html" aria-label="Lead 객체 생성 PoC">Lead&nbsp;객&#8288;체&nbsp;생&#8288;성&nbsp;PoC</a> &ensp;
@@ -55,10 +47,12 @@
     <tr>
       <td>
         <strong>운영 설계</strong><br>
+        <a href="https://github.com/jhheo51-arch/baemin-store-seller-ready-board">셀러 레디 보드</a> &ensp;
+        <a href="https://github.com/jhheo51-arch/exec-brief-agent">임원 보고 에이전트</a> &ensp;
         <a href="https://github.com/jhheo51-arch/claim-relay" aria-label="claim-relay">claim&#8288;-&#8288;relay</a> &ensp;
         <a href="./portfolio/optimesh/CASE-APPROVAL-RECOVERY-20261123-v1.md" aria-label="OptiMesh">OptiMesh</a> &ensp;
         <a href="https://github.com/jhheo51-arch/regional-ops-experiment-board" aria-label="권역별 운영 실험 보드">권&#8288;역&#8288;별&nbsp;운&#8288;영&nbsp;실&#8288;험&nbsp;보&#8288;드</a> &ensp;
-        <a href="https://github.com/jhheo51-arch/dept-morning-brief" aria-label="백화점 아침 점검">백&#8288;화&#8288;점&nbsp;아&#8288;침&nbsp;점&#8288;검</a> &ensp;
+        <a href="https://github.com/jhheo51-arch/morning-brief">Morning Brief</a> &ensp;
         <a href="https://github.com/jhheo51-arch/workflow-atlas-public" aria-label="Workflow Atlas">Workflow&nbsp;Atlas</a> &ensp;
         <a href="https://github.com/jhheo51-arch/workflow-atlas-public/blob/main/skills/one-page-brief/SKILL.md" aria-label="1페이지 핵심 보고 스킬">1페이지&nbsp;핵심&nbsp;보고</a> (<a href="./skills/one-page-brief/examples/aurora-safety-voc-one-page-20261126-v2.pdf" aria-label="Salesforce 안전 결함 VOC 검증 예시 PDF">Salesforce&nbsp;예시&nbsp;PDF</a>) &ensp;
         <a href="https://github.com/jhheo51-arch/workflow-atlas-public/blob/main/skills/rfp/SKILL.md" aria-label="RFP 작성과 대응 스킬">RFP&nbsp;작성과&nbsp;대응</a> &ensp;
@@ -69,6 +63,8 @@
     <tr>
       <td>
         <strong>데이터와 실험</strong><br>
+        <a href="https://github.com/jhheo51-arch/AB-Test">A/B Test</a> &ensp;
+        <a href="https://github.com/jhheo51-arch/yeouido-footfall">여의도 유동인구 분석</a> &ensp;
         <a href="https://github.com/jhheo51-arch/crm-loop/blob/main/docs/CASE-REVISIT-DECISION.md" aria-label="CRM LOOP">CRM&nbsp;LOOP</a> &ensp;
         <a href="https://github.com/jhheo51-arch/jhheo51-arch/blob/main/portfolio/salesforce-mc-crm/service_revisit_demo/README.md" aria-label="A/B 합성 실습">A&#8288;/&#8288;B&nbsp;합&#8288;성&nbsp;실&#8288;습</a> &ensp;
         <a href="https://github.com/jhheo51-arch/irp-growth-radar" aria-label="IRP 계좌 성장 레이더">IRP&nbsp;계&#8288;좌&nbsp;성&#8288;장&nbsp;레&#8288;이&#8288;더</a> &ensp;
