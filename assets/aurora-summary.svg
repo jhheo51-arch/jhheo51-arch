@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+<title id="title">Aurora Owners 360 안전 VOC 이관</title><desc id="desc">안전 VOC 접수 시 두 시간 내 응답 기한을 설정하고 팀장에게 이관하며, 재저장 중복을 막는 규칙을 Apex 테스트 82건으로 검증</desc>
+<rect width="1200" height="500" rx="28" fill="#f1eef8"/><text x="56" y="62" fill="#75668b" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">AURORA OWNERS 360 · SALESFORCE</text>
+<text x="56" y="122" fill="#2b2734" font-family="Arial,sans-serif" font-size="38" font-weight="700">안전 VOC를 접수하고, 기한과 이관 규칙을 적용합니다</text>
+<rect x="56" y="180" width="255" height="205" rx="20" fill="#fff"/><text x="86" y="226" fill="#817690" font-family="Arial,sans-serif" font-size="18">안전 VOC 접수</text><text x="86" y="292" fill="#433755" font-family="Arial,sans-serif" font-size="28" font-weight="700">차량 · 차주 · 사례</text><text x="86" y="341" fill="#6e647a" font-family="Arial,sans-serif" font-size="18">기록을 연결해 맥락 확인</text>
+<path d="M330 282h56m-15-15 15 15-15 15" fill="none" stroke="#9687a9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="405" y="180" width="280" height="205" rx="20" fill="#e4def0"/><text x="435" y="226" fill="#746584" font-family="Arial,sans-serif" font-size="18">자동 처리 규칙</text><text x="435" y="292" fill="#483b5b" font-family="Arial,sans-serif" font-size="30" font-weight="700">응답 기한 +2시간</text><text x="435" y="341" fill="#6e647a" font-family="Arial,sans-serif" font-size="18">팀장 이관 · 재저장 중복 방지</text>
+<path d="M704 282h56m-15-15 15 15-15 15" fill="none" stroke="#9687a9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="779" y="180" width="365" height="205" rx="20" fill="#fff"/><text x="809" y="226" fill="#817690" font-family="Arial,sans-serif" font-size="18">개발 환경 검증</text><text x="809" y="300" fill="#3e6548" font-family="Arial,sans-serif" font-size="56" font-weight="700">82 / 82</text><text x="809" y="345" fill="#536b56" font-family="Arial,sans-serif" font-size="19">Apex 테스트 통과</text>
+<text x="56" y="448" fill="#817690" font-family="Arial,sans-serif" font-size="17">가상 고객 데이터 · 실제 운영 성과 아님</text></svg>
