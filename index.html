@@ -340,8 +340,8 @@
     .catalog-featured-note{font-size:.75rem;line-height:1.65;color:var(--muted);margin-top:12px}
     .catalog-featured-link{display:inline-flex;gap:12px;align-items:center;margin-top:12px;font-size:.875rem;font-weight:650;color:var(--navy);text-underline-offset:4px}
     .catalog-featured-link:hover{text-decoration:underline}
-    .catalog-featured-image{display:block;min-width:0;overflow:hidden;border-radius:12px;background:#fff}
-    .catalog-featured-image img{display:block;width:100%;height:auto}
+    .catalog-featured-image{display:block;align-self:center;min-width:0;aspect-ratio:12/5;overflow:hidden;border-radius:12px;background:#fff}
+    .catalog-featured-image img{display:block;width:100%;height:100%;object-fit:cover}
     .catalog-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
     .catalog-card{display:flex;flex-direction:column;min-width:0;padding:27px 26px 23px;border-radius:24px;background:var(--evidence);color:var(--navy);isolation:isolate}
     .catalog-aurora{background:#F0F4FA}.catalog-experiment{background:#EDF6FF}.catalog-lead{background:#F5F3EC}
@@ -352,11 +352,8 @@
     .catalog-preview{margin-top:27px;min-width:0;display:flex;align-items:center;height:154px}
     .catalog-window{width:100%;overflow:hidden;border-radius:9px;background:#fff;box-shadow:0 9px 23px #032d6011}
     .catalog-app-name{display:block;font-size:.75rem;line-height:1.6;font-weight:550;padding:8px 11px;color:var(--navy);background:#fff}
-    .catalog-screen{position:relative;width:100%;aspect-ratio:2.6;overflow:hidden;background:white}
-    .catalog-screen img{display:block;max-width:none;height:auto;position:absolute}
-    .catalog-screen-loop img{width:116%;left:-2%;top:-10%}
-    .catalog-screen-aurora img{width:166%;left:-3%;top:-39%}
-    .catalog-screen-tool img{width:124%;left:-21%;top:-15%}
+    .catalog-screen{position:relative;width:100%;aspect-ratio:12/5;overflow:hidden;background:white}
+    .catalog-screen img{display:block;width:100%;height:100%;object-fit:cover}
 
 
 
@@ -560,28 +557,28 @@
           <a class="catalog-featured-link" href="not-sent.html">진단 절차와 분류 근거 보기 <span aria-hidden="true">↗</span></a>
         </div>
         <a class="catalog-featured-image" href="not-sent.html" aria-label="Marketing Cloud 미발송 진단 상세 보기">
-          <img src="https://raw.githubusercontent.com/jhheo51-arch/jhheo51-arch/107be412181cbf39f157fc9b397cebdb0c9c1b35/portfolio/salesforce-mc-crm/assets/sfmc-official-not-sent-20261123-v1/04-not-sent-reason.png" alt="Not Sent 결과 CSV에서 Account Level Opt Out 미발송 사유를 확인하는 공식 화면">
+          <img src="assets/not-sent-summary.svg" alt="가상 미발송 7건 중 4건 보호 유지, 3건 원인 확인, 자동 재발송 0건">
         </a>
       </article>
 <div class="catalog-grid">
 <a class="catalog-card catalog-loop" href="#crm-loop">
           <div class="catalog-copy"><p class="catalog-scope">공개 거래 자료 분석 / 캠페인 설계</p><h3>CRM LOOP</h3><p class="catalog-description">대상, 대조군, 90일 관찰 기준 설계</p></div><p class="catalog-proof">근거: 5,812명 분석, 대상 후보 666명. 실제 발송 없음.</p>
-          <div class="catalog-preview" aria-hidden="true"><div class="catalog-window"><span class="catalog-app-name">CRM LOOP</span><div class="catalog-screen catalog-screen-loop"><img src="assets/crm_loop_app_measurement.png" alt="" width="1356" height="742"></div></div></div>
+          <div class="catalog-preview"><div class="catalog-window"><span class="catalog-app-name">CRM LOOP</span><div class="catalog-screen catalog-screen-loop"><img src="assets/crm-loop-summary.svg" alt="5,812명 분석에서 666명 후보를 고르고 70 대 30 비교로 90일 재구매를 관찰"></div></div></div>
           <span class="catalog-link-label">프로젝트 보기</span>
         </a>
 <a class="catalog-card catalog-lead" href="lead-poc.html">
           <div class="catalog-copy"><p class="catalog-scope">인턴 경험 / Salesforce 연계 PoC</p><h3>Lead 생성 PoC</h3><p class="catalog-description">웹 입력 필드 매핑과 저장 결과 확인</p></div><p class="catalog-proof">검증: 테스트 입력으로 Salesforce Lead 생성 확인</p>
-          <div class="catalog-preview" aria-hidden="true"><div class="catalog-window"><span class="catalog-app-name">Salesforce Lead / 검증 화면</span><div class="catalog-screen catalog-screen-lead"><img src="assets/lead_poc_redacted.png" alt="" width="1536" height="1024"></div></div></div>
+          <div class="catalog-preview"><div class="catalog-window"><span class="catalog-app-name">Salesforce Lead / 검증 화면</span><div class="catalog-screen catalog-screen-lead"><img src="assets/lead-poc-summary.svg" alt="웹 문의 입력값을 Lead 필드에 연결하고 저장된 레코드를 확인"></div></div></div>
           <span class="catalog-link-label">PoC 사례 보기</span>
         </a>
 <a class="catalog-card catalog-aurora" href="#aurora">
           <div class="catalog-copy"><p class="catalog-scope">개인 프로젝트 / 가상 고객 Salesforce 실습</p><h3>Aurora Owners 360</h3><p class="catalog-description">안전 VOC 규칙을 기획하고 개발 환경에서 검증</p></div><p class="catalog-proof">검증: 2시간 기한, 중복 이관 방지. Apex 테스트 82/82 통과</p>
-          <div class="catalog-preview" aria-hidden="true"><div class="catalog-window"><span class="catalog-app-name">Aurora Owners 360</span><div class="catalog-screen catalog-screen-aurora"><img src="assets/aurora_voc_record.jpg" alt="" width="1536" height="674"></div></div></div>
+          <div class="catalog-preview"><div class="catalog-window"><span class="catalog-app-name">Aurora Owners 360</span><div class="catalog-screen catalog-screen-aurora"><img src="assets/aurora-summary.svg" alt="안전 VOC에 두 시간 응답 기한과 팀장 이관 규칙을 적용하고 Apex 테스트 82건 통과"></div></div></div>
           <span class="catalog-link-label">프로젝트 보기</span>
         </a>
 <a class="catalog-card catalog-experiment" href="#experiment">
           <div class="catalog-copy"><p class="catalog-scope">AI 협업 / 합성 데이터 실습</p><h3>CRM A/B Test</h3><p class="catalog-description">완료율과 보호 지표를 보고 확대 보류</p></div><p class="catalog-proof">판단: 개선 폭, 수신 철회, 수용량을 함께 검토</p>
-          <div class="catalog-preview" aria-hidden="true"><div class="catalog-window"><span class="catalog-app-name">A/B 테스트 작업실 / 가상 예시</span><div class="catalog-screen catalog-screen-tool"><img src="assets/ab_tool_preview.png" alt="" width="1440" height="2196" loading="lazy" decoding="async"></div></div></div>
+          <div class="catalog-preview"><div class="catalog-window"><span class="catalog-app-name">A/B 테스트 작업실 / 가상 예시</span><div class="catalog-screen catalog-screen-tool"><img src="assets/ab-test-summary.svg" alt="합성 데이터 A 9.15%, B 10.24%, 대조군 6.12% 비교 후 전면 확대 보류"></div></div></div>
           <span class="catalog-link-label">프로젝트 보기</span>
         </a>
       </div>
@@ -610,8 +607,8 @@
       <h3 id="about-credentials">자격증</h3>
       <h4>Salesforce</h4>
       <ul class="about-certifications">
-        <li><span>Marketing Cloud Engagement Administrator</span><time datetime="2023-09">2023.09</time></li>
-        <li><span>Marketing Cloud Engagement Consultant</span><time datetime="2024-02">2024.02</time></li>
+        <li><span>Salesforce Certified Marketing Cloud Engagement Administrator</span><time datetime="2023-09">2023.09</time></li>
+        <li><span>Salesforce Certified Marketing Cloud Engagement Consultant</span><time datetime="2024-02">2024.02</time></li>
         <li><span>Agentforce Specialist</span><time datetime="2025-04">2025.04</time></li>
         <li><span>AI Associate</span><time datetime="2024-12">2024.12</time></li>
       </ul>
