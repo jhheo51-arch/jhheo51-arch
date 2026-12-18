@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#FFFFFF">
-  <meta name="description" content="허재혁의 CRM 포트폴리오. 고객 분석, 캠페인 설계와 Salesforce 상담 흐름 구현 사례를 소개합니다.">
-  <title>허재혁 | Salesforce, CRM 포트폴리오</title>
+  <meta name="description" content="허재혁의 작업 기록. 고객 데이터와 운영 맥락을 근거로 실행 가능한 CRM 판단을 만드는 과정을 소개합니다.">
+  <title>허재혁 | 근거를 다음 행동으로</title>
   <link rel="stylesheet" href="assets/portfolio-typography.css">
   <style>
     :root{--ink:#20211f;--muted:#65675f;--yellow:#f9ed52;--soft:#f7f8f4;--line:#e6e7e1;--green:#315c43;--radius:28px;--page:1180px;--font:var(--portfolio-font)}
@@ -326,13 +326,29 @@
     .cover-author{display:flex;align-items:center;justify-content:center;gap:14px;font-size:1.5rem;line-height:1.5;color:var(--navy);font-weight:650;margin-top:20px}
     .cover-author>span{border-left:1px solid var(--line);padding-left:14px;font-size:1.125rem;font-weight:500;color:var(--muted)}
     .project-catalog{padding-bottom:66px;scroll-margin-top:100px}
-    .project-catalog h2{font-size:1.5rem;line-height:1.5;color:var(--navy);letter-spacing:-.03em;font-weight:650;margin-bottom:23px}
-    .catalog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+    .catalog-intro{max-width:760px;font-size:.9rem;line-height:1.8;color:var(--muted);margin:0 0 20px}
+    .catalog-credentials{display:block;margin-top:6px;color:var(--navy);font-weight:600}
+    .project-catalog h2{font-size:1.5rem;line-height:1.5;color:var(--navy);letter-spacing:-.03em;font-weight:650;margin-bottom:10px}
+    .catalog-featured{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);gap:28px;align-items:center;padding:30px;margin:4px 0 24px;background:#EEF3EA;border-radius:22px}
+    .catalog-featured-label{font-size:.78rem;line-height:1.6;color:var(--muted);letter-spacing:.025em}
+    .catalog-featured h3{font-size:1.5rem;line-height:1.4;color:var(--navy);margin:8px 0}
+    .catalog-featured-lead{font-size:1rem;line-height:1.75;color:var(--navy)}
+    .catalog-featured-proof{display:grid;gap:7px;margin:16px 0 0}
+    .catalog-featured-proof>div{display:grid;grid-template-columns:4em 1fr;gap:10px;font-size:.82rem;line-height:1.65}
+    .catalog-featured-proof dt{font-weight:650;color:var(--navy)}
+    .catalog-featured-proof dd{margin:0;color:var(--muted)}
+    .catalog-featured-note{font-size:.75rem;line-height:1.65;color:var(--muted);margin-top:12px}
+    .catalog-featured-link{display:inline-flex;gap:12px;align-items:center;margin-top:12px;font-size:.875rem;font-weight:650;color:var(--navy);text-underline-offset:4px}
+    .catalog-featured-link:hover{text-decoration:underline}
+    .catalog-featured-image{display:block;min-width:0;overflow:hidden;border-radius:12px;background:#fff}
+    .catalog-featured-image img{display:block;width:100%;height:auto}
+    .catalog-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
     .catalog-card{display:flex;flex-direction:column;min-width:0;padding:27px 26px 23px;border-radius:24px;background:var(--evidence);color:var(--navy);isolation:isolate}
-    .catalog-aurora{background:#F0F4FA}.catalog-experiment{background:#EDF6FF}
+    .catalog-aurora{background:#F0F4FA}.catalog-experiment{background:#EDF6FF}.catalog-lead{background:#F5F3EC}
     .catalog-copy{min-width:0}.catalog-scope{font-size:.875rem;line-height:1.7;color:var(--muted)}
     .catalog-card h3{font-size:1.625rem;line-height:1.4;font-weight:680;letter-spacing:-.035em;margin-top:10px;text-wrap:pretty}
     .catalog-description{font-size:1rem;line-height:1.7;margin-top:7px;letter-spacing:-.025em;color:var(--navy)}
+    .catalog-proof{font-size:.78rem;line-height:1.65;margin-top:9px;color:var(--muted)}
     .catalog-preview{margin-top:27px;min-width:0;display:flex;align-items:center;height:154px}
     .catalog-window{width:100%;overflow:hidden;border-radius:9px;background:#fff;box-shadow:0 9px 23px #032d6011}
     .catalog-app-name{display:block;font-size:.75rem;line-height:1.6;font-weight:550;padding:8px 11px;color:var(--navy);background:#fff}
@@ -349,16 +365,17 @@
     .catalog-link-label{align-self:flex-start;font-size:.875rem;line-height:1.7;font-weight:550;margin-top:18px;text-underline-offset:5px}
     .catalog-card:hover .catalog-link-label{text-decoration:underline}.catalog-card:focus-visible{outline:3px solid var(--blue);outline-offset:5px}
     @media(max-width:1050px) and (min-width:761px){.catalog-grid{gap:16px}.catalog-card{padding:24px 19px 21px}.catalog-card h3{font-size:1.375rem}.catalog-description{font-size:1rem;min-height:3.4em}.catalog-scope{min-height:3.4em}.catalog-preview{height:140px}}
-    @media(max-width:760px){.cover-heading{padding-top:44px;padding-bottom:39px}.cover-discipline{font-size:.875rem;margin-bottom:14px}.cover-heading h1{font-size:2.75rem;line-height:1.25}.cover-author{font-size:1.25rem;margin-top:17px}.cover-author>span{font-size:1rem}.project-catalog{padding-bottom:46px;scroll-margin-top:86px}.project-catalog h2{font-size:1.25rem;margin-bottom:18px}.catalog-grid{grid-template-columns:1fr;gap:16px}.catalog-card{padding:24px;border-radius:20px}.catalog-card h3{font-size:1.625rem}.catalog-preview{height:auto;margin-top:23px}.catalog-screen{aspect-ratio:2.2}.catalog-screen-aurora img{top:-34%}.catalog-link-label{margin-top:20px}}
-    @media print{.cover-heading{padding-top:25px;padding-bottom:30px}.cover-heading h1{font-size:44px}.project-catalog{padding-bottom:35px}.catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.catalog-card{break-inside:avoid;padding:18px;print-color-adjust:exact;-webkit-print-color-adjust:exact}.catalog-card h3{font-size:20px}.catalog-scope,.catalog-description{font-size:12px}.catalog-preview{height:auto}.catalog-link-label{display:none}}
+    @media(max-width:760px){.catalog-featured{grid-template-columns:1fr;gap:18px;padding:22px}.catalog-featured-proof>div{grid-template-columns:4em 1fr}.cover-heading{padding-top:44px;padding-bottom:39px}.cover-discipline{font-size:.875rem;margin-bottom:14px}.cover-heading h1{font-size:2.75rem;line-height:1.25}.cover-author{font-size:1.25rem;margin-top:17px}.cover-author>span{font-size:1rem}.project-catalog{padding-bottom:46px;scroll-margin-top:86px}.project-catalog h2{font-size:1.25rem;margin-bottom:18px}.catalog-grid{grid-template-columns:1fr;gap:16px}.catalog-card{padding:24px;border-radius:20px}.catalog-card h3{font-size:1.625rem}.catalog-preview{height:auto;margin-top:23px}.catalog-screen{aspect-ratio:2.2}.catalog-screen-aurora img{top:-34%}.catalog-link-label{margin-top:20px}}
+    @media print{.cover-heading{padding-top:25px;padding-bottom:30px}.cover-heading h1{font-size:44px}.project-catalog{padding-bottom:35px}.catalog-featured{break-inside:avoid;grid-template-columns:1.1fr .9fr;gap:16px;padding:16px;margin:0 0 14px;print-color-adjust:exact;-webkit-print-color-adjust:exact}.catalog-featured-image{max-height:150px}.catalog-featured-image img{max-height:150px;object-fit:cover}.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.catalog-card{break-inside:avoid;padding:18px;print-color-adjust:exact;-webkit-print-color-adjust:exact}.catalog-card h3{font-size:20px}.catalog-scope,.catalog-description,.catalog-proof{font-size:12px}.catalog-preview{height:auto}.catalog-link-label{display:none}}
     /* Cover typography: solid navy, open tracking, one short entrance. */
     .portfolio-cover{--ease-out:cubic-bezier(0.23,1,0.32,1)}
     .cover-heading .cover-wordmark{font-size:clamp(3rem,9vw,8rem);font-weight:780;line-height:1.12;letter-spacing:.035em}
     .cover-wordmark-visual{display:inline-flex;align-items:baseline;white-space:nowrap;overflow:hidden;padding:.04em .055em .12em;vertical-align:top}
+    .cover-wordmark-visual.identity-wordmark{display:block;white-space:normal;overflow:visible;letter-spacing:-.035em}
     .cover-wordmark-visual>span{display:inline-block;opacity:1;transform:none}
     @keyframes cover-letter-enter{from{opacity:0;transform:translateY(35%)}to{opacity:1;transform:translateY(0)}}
     @media(prefers-reduced-motion:no-preference){.cover-wordmark-visual>span{animation:cover-letter-enter 300ms var(--ease-out) both;animation-delay:calc(var(--letter)*40ms)}}
-    @media(max-width:760px){.cover-heading .cover-wordmark{font-size:clamp(2.75rem,12vw,5rem);letter-spacing:.035em}.cover-wordmark-visual{padding-bottom:.1em}}
+    @media(max-width:760px){.cover-heading .cover-wordmark{font-size:clamp(2.75rem,12vw,5rem);letter-spacing:.035em}.cover-wordmark-visual{padding-bottom:.1em}.cover-wordmark-visual.identity-wordmark{letter-spacing:-.045em}}
     @media print{.cover-heading .cover-wordmark{font-size:64px}.cover-wordmark-visual>span{animation:none!important;opacity:1;transform:none}}
     /* Every disclosure previews its contents and names the action explicitly. */
     .source-details summary{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:24px 0;cursor:pointer;list-style:none;color:var(--navy)}
@@ -516,31 +533,54 @@
 <noscript><p id="not-sent"><a href="not-sent.html">Marketing Cloud 미발송 진단 보기</a></p></noscript>
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="site-header" id="top"><div class="wrap header-inner">
-  <a class="brand" href="#top" aria-label="허재혁 포트폴리오 처음으로">허재혁</a>
+  <a class="brand" href="#top" aria-label="허재혁, 근거를 다음 행동으로">허재혁</a>
   <nav class="header-links" aria-label="주 메뉴"><a href="#about">ABOUT ME</a><a href="#work">프로젝트</a><a class="nav-external" href="https://github.com/jhheo51-arch" target="_blank" rel="noopener noreferrer"><svg class="github-mark" aria-hidden="true" focusable="false" fill="currentColor" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/></svg>GitHub <span aria-hidden="true">↗</span></a></nav>
 </div></header>
 <main id="main">
   <section class="portfolio-cover" aria-labelledby="hero-title">
     <div class="cover-heading wrap">
-      <p class="cover-discipline">누구에게 보낼지, 누구를 제외할지, 결과를 보고 언제 확대할지 판단합니다.</p>
-      <h1 class="cover-wordmark" id="hero-title"><span class="sr-only">PORTFOLIO</span><span class="cover-wordmark-visual" aria-hidden="true"><span style="--letter:0">P</span><span style="--letter:1">O</span><span style="--letter:2">R</span><span style="--letter:3">T</span><span style="--letter:4">F</span><span style="--letter:5">O</span><span style="--letter:6">L</span><span style="--letter:7">I</span><span style="--letter:8">O</span></span></h1>
-      <p class="cover-author">허재혁 <span>CRM</span></p>
+      <p class="cover-discipline">고객과 현장의 기록을 살펴 실행 가능한 CRM 판단으로 연결합니다.</p>
+      <h1 class="cover-wordmark" id="hero-title"><span class="sr-only">근거를 다음 행동으로</span><span class="cover-wordmark-visual identity-wordmark" aria-hidden="true">근거를<br>다음 행동으로</span></h1>
+      <p class="cover-author">허재혁 <span>CRM 기획과 운영 설계</span></p>
     </div>
     <section class="project-catalog wrap" id="work" aria-labelledby="work-title">
       <h2 id="work-title">프로젝트</h2>
-      <div class="catalog-grid">
-        <a class="catalog-card catalog-loop" href="#crm-loop">
-          <div class="catalog-copy"><p class="catalog-scope">공개 데이터 분석과 캠페인 설계</p><h3>CRM LOOP</h3><p class="catalog-description">666명 캠페인 설계, 별도 Hillstrom 실험</p></div>
+      <p class="catalog-intro">캠페인 설계와 측정, Salesforce 데이터 연결, 운영 규칙 구현, 실험 판단을 보여 주는 사례입니다.<span class="catalog-credentials">관련 자격: Marketing Cloud Engagement Administrator / Consultant</span></p>
+            <article class="catalog-featured" aria-labelledby="not-sent-feature-title">
+        <div class="catalog-featured-copy">
+          <p class="catalog-featured-label">핵심 사례 / Salesforce Marketing Cloud 운영</p>
+          <h3 id="not-sent-feature-title">Marketing Cloud 미발송 진단</h3>
+          <p class="catalog-featured-lead">예정 수와 실제 발송 수가 다를 때, 고객별 미발송 사유를 확인하고 안전한 후속 조치를 나누는 절차를 설계했습니다.</p>
+          <dl class="catalog-featured-proof">
+            <div><dt>내 역할</dt><dd>미발송 사유 분류와 재발송 전 확인 기준 설계</dd></div>
+            <div><dt>검증</dt><dd>가상 CSV 대상 7행 분류, 자동 재발송 0건</dd></div>
+            <div><dt>범위</dt><dd>보호 유지 4건, 원천·콘텐츠·담당자 확인 각 1건</dd></div>
+          </dl>
+          <p class="catalog-featured-note">가상 데이터 실습입니다. 실제 계정 추출이나 발송은 하지 않았습니다.</p>
+          <a class="catalog-featured-link" href="not-sent.html">진단 절차와 분류 근거 보기 <span aria-hidden="true">↗</span></a>
+        </div>
+        <a class="catalog-featured-image" href="not-sent.html" aria-label="Marketing Cloud 미발송 진단 상세 보기">
+          <img src="https://raw.githubusercontent.com/jhheo51-arch/jhheo51-arch/107be412181cbf39f157fc9b397cebdb0c9c1b35/portfolio/salesforce-mc-crm/assets/sfmc-official-not-sent-20261123-v1/04-not-sent-reason.png" alt="Not Sent 결과 CSV에서 Account Level Opt Out 미발송 사유를 확인하는 공식 화면">
+        </a>
+      </article>
+<div class="catalog-grid">
+<a class="catalog-card catalog-loop" href="#crm-loop">
+          <div class="catalog-copy"><p class="catalog-scope">공개 거래 자료 분석 / 캠페인 설계</p><h3>CRM LOOP</h3><p class="catalog-description">대상, 대조군, 90일 관찰 기준 설계</p></div><p class="catalog-proof">근거: 5,812명 분석, 대상 후보 666명. 실제 발송 없음.</p>
           <div class="catalog-preview" aria-hidden="true"><div class="catalog-window"><span class="catalog-app-name">CRM LOOP</span><div class="catalog-screen catalog-screen-loop"><img src="assets/crm_loop_app_measurement.png" alt="" width="1356" height="742"></div></div></div>
           <span class="catalog-link-label">프로젝트 보기</span>
         </a>
-        <a class="catalog-card catalog-aurora" href="#aurora">
-          <div class="catalog-copy"><p class="catalog-scope">Salesforce 개발 환경 구현</p><h3>Aurora Owners 360</h3><p class="catalog-description">VOC 이관 규칙 설계와 개발 환경 검증</p></div>
+<a class="catalog-card catalog-lead" href="lead-poc.html">
+          <div class="catalog-copy"><p class="catalog-scope">인턴 경험 / Salesforce 연계 PoC</p><h3>Lead 생성 PoC</h3><p class="catalog-description">웹 입력 필드 매핑과 저장 결과 확인</p></div><p class="catalog-proof">검증: 테스트 입력으로 Salesforce Lead 생성 확인</p>
+          <div class="catalog-preview" aria-hidden="true"><div class="catalog-window"><span class="catalog-app-name">Salesforce Lead / 검증 화면</span><div class="catalog-screen catalog-screen-lead"><img src="assets/lead_poc_redacted.png" alt="" width="1536" height="1024"></div></div></div>
+          <span class="catalog-link-label">PoC 사례 보기</span>
+        </a>
+<a class="catalog-card catalog-aurora" href="#aurora">
+          <div class="catalog-copy"><p class="catalog-scope">개인 프로젝트 / 가상 고객 Salesforce 실습</p><h3>Aurora Owners 360</h3><p class="catalog-description">안전 VOC 규칙을 기획하고 개발 환경에서 검증</p></div><p class="catalog-proof">검증: 2시간 기한, 중복 이관 방지. Apex 테스트 82/82 통과</p>
           <div class="catalog-preview" aria-hidden="true"><div class="catalog-window"><span class="catalog-app-name">Aurora Owners 360</span><div class="catalog-screen catalog-screen-aurora"><img src="assets/aurora_voc_record.jpg" alt="" width="1536" height="674"></div></div></div>
           <span class="catalog-link-label">프로젝트 보기</span>
         </a>
-        <a class="catalog-card catalog-experiment" href="#experiment">
-          <div class="catalog-copy"><p class="catalog-scope">AI와 함께한 합성 실습</p><h3>CRM A/B Test</h3><p class="catalog-description">완료율이 높아도 전면 적용을 보류한 이유</p></div>
+<a class="catalog-card catalog-experiment" href="#experiment">
+          <div class="catalog-copy"><p class="catalog-scope">AI 협업 / 합성 데이터 실습</p><h3>CRM A/B Test</h3><p class="catalog-description">완료율과 보호 지표를 보고 확대 보류</p></div><p class="catalog-proof">판단: 개선 폭, 수신 철회, 수용량을 함께 검토</p>
           <div class="catalog-preview" aria-hidden="true"><div class="catalog-window"><span class="catalog-app-name">A/B 테스트 작업실 / 가상 예시</span><div class="catalog-screen catalog-screen-tool"><img src="assets/ab_tool_preview.png" alt="" width="1440" height="2196" loading="lazy" decoding="async"></div></div></div>
           <span class="catalog-link-label">프로젝트 보기</span>
         </a>
@@ -593,7 +633,7 @@
   <div><dt>효과 분석</dt><dd>별도로, Kevin Hillstrom이 2008년에 공개한 이메일 실험 <strong>64,000명</strong>을 분석해 발송군과 미발송군을 비교했습니다. <a class="evidence-source" href="https://blog.minethatdata.com/2008/03/minethatdata-e-mail-analytics-and-data.html" target="_blank" rel="noopener noreferrer">MineThatData 원문 보기</a></dd></div>
 </dl><div class="story-row poc-row" id="lead-poc"><div class="story-copy"><p class="small-label">출발점 / Lead 레코드 생성 PoC</p><h3>화면의 완료 다음에, 레코드가 남는지.</h3><p>웹 문의 입력 항목과 개인정보 동의값을 정리하고 Web-to-Lead로 보낼 값을 Lead 필드에 대응시켰습니다. 시험 문의를 제출한 뒤 Lead 목록과 상세 화면에서 레코드 생성과 저장값을 확인했습니다.</p></div><figure class="story-image poc-visual">
   <img src="assets/lead_poc_redacted.png" width="850" height="531" loading="lazy" decoding="async" alt="시험 문의로 생성된 Salesforce Lead 상세 화면. 주소창, 레코드 ID와 사람 이름은 가림 처리했습니다.">
-  <figcaption>웹 문의 시험 제출 후 생성된 Salesforce Lead 상세 화면입니다. 기존 PM 포트폴리오 10쪽의 캡처에서 주소창, 레코드 ID와 이름을 가렸습니다. <a href="assets/lead_poc_redacted.png" target="_blank" rel="noopener noreferrer">가림 처리된 전체 화면 보기</a></figcaption>
+  <figcaption>웹 문의 시험 제출 후 생성된 Salesforce Lead 상세 화면입니다. 기존 PM 사례 자료 10쪽의 캡처에서 주소창, 레코드 ID와 이름을 가렸습니다. <a href="assets/lead_poc_redacted.png" target="_blank" rel="noopener noreferrer">가림 처리된 전체 화면 보기</a></figcaption>
 </figure></div><div class="chapter-pause"><p class="small-label">대상 선정 / UCI 구매 데이터</p><h3>구매가 뜸해졌지만, 돌아올 가능성이 남은 고객부터.</h3><p>구매 시점과 빈도로 고객군을 나누고, 이탈 위험 고객을 첫 시험 대상으로 골랐습니다.</p><div class="metric-line"><div><strong>5,812<span>명</span></strong><small>분석 고객</small></div><div><strong>666<span>명</span></strong><small>캠페인 설계 대상</small></div><div><strong>90<span>일</span></strong><small>계획한 재구매 관측 기간</small></div></div></div>
 <div class="image-chapter"><div class="story-heading"><p class="small-label">효과 측정 / 별도의 Hillstrom 공개 실험</p><h3>방문을 늘리는 메일과, 이익을 남기는 발송은 다릅니다.</h3><p>고객군별 효과와 발송 비용을 함께 보고, 전원 발송을 당연한 답으로 두지 않았습니다.</p></div><div class="crm-app-visual"><figure class="story-image "><div class="mockup-stage mockup-crm"><div class="mockup-device"><div class="app-window">
       <div class="window-chrome" aria-hidden="true"><span class="window-controls"><i></i><i></i><i></i></span><span class="window-title">CRM LOOP</span><span class="window-context">CAMPAIGN MEASUREMENT</span></div>
@@ -739,6 +779,6 @@
 
   <section class="closing" aria-labelledby="closing-title"><div class="wrap closing-inner"><div><h2 id="closing-title">고객 기록에서 실행 판단까지.</h2><p>Lead 연결, 고객군, Journey 설계, 상담 Flow 구현과 실험 결과 검토.</p></div><div class="closing-actions"><a class="button dark" href="https://github.com/jhheo51-arch" target="_blank" rel="noopener noreferrer"><svg class="github-mark" aria-hidden="true" focusable="false" fill="currentColor" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/></svg>GitHub에서 작업 더 보기 <span aria-hidden="true">↗</span></a></div></div></section>
 </main>
-<footer class="footer wrap"><div class="footer-top"><a class="footer-name" href="#top">허재혁 <span style="font-size:11px;font-weight:450;margin-left:7px;color:#72776b">CRM Portfolio</span></a><span>기록에서 실행 검증까지</span><a class="footer-resume" href="resume.html">공개 이력서</a><a class="back-top" href="#top">처음으로 <span aria-hidden="true">↑</span></a></div><p class="footer-note">회사 업무에서 확인한 범위는 Lead 레코드 생성 PoC입니다. CRM LOOP는 공개 데이터 분석과 캠페인 설계, Aurora는 개발 환경 구현, 정기 점검 A/B는 AI 협업 합성 실습입니다. 실제 캠페인 발송이나 고객센터 운영 성과는 포함하지 않습니다. (2026.11)</p></footer>
+<footer class="footer wrap"><div class="footer-top"><a class="footer-name" href="#top">허재혁 <span style="font-size:11px;font-weight:450;margin-left:7px;color:#72776b">근거에서 실행 판단까지</span></a><span>기록에서 실행 검증까지</span><a class="footer-resume" href="resume.html">공개 이력서</a><a class="back-top" href="#top">처음으로 <span aria-hidden="true">↑</span></a></div><p class="footer-note">회사 업무에서 확인한 범위는 Lead 레코드 생성 PoC입니다. CRM LOOP는 공개 데이터 분석과 캠페인 설계, Aurora는 개발 환경 구현, 정기 점검 A/B는 AI 협업 합성 실습입니다. 실제 캠페인 발송이나 고객센터 운영 성과는 포함하지 않습니다. (2026.11)</p></footer>
 
 </body></html>
