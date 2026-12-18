@@ -332,7 +332,7 @@
     .catalog-aurora{background:#F0F4FA}.catalog-experiment{background:#EDF6FF}.catalog-lead{background:#F5F3EC}
     .catalog-copy{min-width:0}.catalog-scope{font-size:.875rem;line-height:1.7;color:var(--muted)}
     .catalog-card h3{font-size:1.625rem;line-height:1.4;font-weight:680;letter-spacing:-.035em;margin-top:10px;text-wrap:pretty}
-    .catalog-description{font-size:1rem;line-height:1.7;margin-top:7px;letter-spacing:-.025em;color:var(--navy)}
+    .catalog-description{font-size:1rem;line-height:1.7;margin-top:7px;letter-spacing:-.025em;color:var(--navy)}\n    .catalog-proof{font-size:.78rem;line-height:1.65;margin-top:9px;color:var(--muted)}
     .catalog-preview{margin-top:27px;min-width:0;display:flex;align-items:center;height:154px}
     .catalog-window{width:100%;overflow:hidden;border-radius:9px;background:#fff;box-shadow:0 9px 23px #032d6011}
     .catalog-app-name{display:block;font-size:.75rem;line-height:1.6;font-weight:550;padding:8px 11px;color:var(--navy);background:#fff}
@@ -529,23 +529,23 @@
     <section class="project-catalog wrap" id="work" aria-labelledby="work-title">
       <h2 id="work-title">프로젝트</h2>
       <div class="catalog-grid">
-        <a class="catalog-card catalog-loop" href="#crm-loop">
-          <div class="catalog-copy"><p class="catalog-scope">공개 데이터 분석과 캠페인 설계</p><h3>CRM LOOP</h3><p class="catalog-description">666명 대상 후보 설계, 실제 발송 없음</p></div>
-          <div class="catalog-preview" aria-hidden="true"><div class="catalog-window"><span class="catalog-app-name">CRM LOOP</span><div class="catalog-screen catalog-screen-loop"><img src="assets/crm_loop_app_measurement.png" alt="" width="1356" height="742"></div></div></div>
-          <span class="catalog-link-label">프로젝트 보기</span>
-        </a>
         <a class="catalog-card catalog-lead" href="lead-poc.html">
-          <div class="catalog-copy"><p class="catalog-scope">인턴 경험, 웹 문의 연결 PoC</p><h3>Lead 객체 생성</h3><p class="catalog-description">입력 필드와 Salesforce 저장값 검증</p></div>
+          <div class="catalog-copy"><p class="catalog-scope">인턴 경험 · Salesforce 연계 PoC</p><h3>Lead 생성 PoC</h3><p class="catalog-description">웹 입력 필드 매핑과 저장 결과 확인</p></div><p class="catalog-proof">검증: 테스트 입력으로 Salesforce Lead 생성 확인</p>
           <div class="catalog-preview" aria-hidden="true"><div class="catalog-window"><span class="catalog-app-name">Salesforce Lead / 검증 화면</span><div class="catalog-screen catalog-screen-lead"><img src="assets/lead_poc_redacted.png" alt="" width="1536" height="1024"></div></div></div>
           <span class="catalog-link-label">PoC 사례 보기</span>
         </a>
+        <a class="catalog-card catalog-loop" href="#crm-loop">
+          <div class="catalog-copy"><p class="catalog-scope">공개 거래 자료 분석 · 캠페인 설계</p><h3>CRM LOOP</h3><p class="catalog-description">대상·대조군·90일 관찰 기준 설계</p></div><p class="catalog-proof">근거: 5,812명 분석 · 666명 후보 · 실제 발송 없음</p>
+          <div class="catalog-preview" aria-hidden="true"><div class="catalog-window"><span class="catalog-app-name">CRM LOOP</span><div class="catalog-screen catalog-screen-loop"><img src="assets/crm_loop_app_measurement.png" alt="" width="1356" height="742"></div></div></div>
+          <span class="catalog-link-label">프로젝트 보기</span>
+        </a>
         <a class="catalog-card catalog-aurora" href="#aurora">
-          <div class="catalog-copy"><p class="catalog-scope">Salesforce 개발 환경 구현</p><h3>Aurora Owners 360</h3><p class="catalog-description">VOC 이관 규칙 설계와 개발 환경 검증</p></div>
+          <div class="catalog-copy"><p class="catalog-scope">개인 프로젝트 · 가상 고객 Salesforce 실습</p><h3>Aurora Owners 360</h3><p class="catalog-description">안전 VOC 규칙을 기획하고 개발 환경에서 검증</p></div><p class="catalog-proof">검증: 2시간 기한 · 중복 방지 · Apex 테스트 82/82 통과</p>
           <div class="catalog-preview" aria-hidden="true"><div class="catalog-window"><span class="catalog-app-name">Aurora Owners 360</span><div class="catalog-screen catalog-screen-aurora"><img src="assets/aurora_voc_record.jpg" alt="" width="1536" height="674"></div></div></div>
           <span class="catalog-link-label">프로젝트 보기</span>
         </a>
         <a class="catalog-card catalog-experiment" href="#experiment">
-          <div class="catalog-copy"><p class="catalog-scope">AI와 함께한 합성 실습</p><h3>CRM A/B Test</h3><p class="catalog-description">완료율이 높아도 전면 적용을 보류한 이유</p></div>
+          <div class="catalog-copy"><p class="catalog-scope">AI 협업 · 합성 데이터 실습</p><h3>CRM A/B Test</h3><p class="catalog-description">완료율과 보호 지표를 보고 확대 보류</p></div><p class="catalog-proof">판단: 개선 폭·수신 철회·수용량을 함께 검토</p>
           <div class="catalog-preview" aria-hidden="true"><div class="catalog-window"><span class="catalog-app-name">A/B 테스트 작업실 / 가상 예시</span><div class="catalog-screen catalog-screen-tool"><img src="assets/ab_tool_preview.png" alt="" width="1440" height="2196" loading="lazy" decoding="async"></div></div></div>
           <span class="catalog-link-label">프로젝트 보기</span>
         </a>
