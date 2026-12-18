@@ -327,9 +327,9 @@
     .cover-author>span{border-left:1px solid var(--line);padding-left:14px;font-size:1.125rem;font-weight:500;color:var(--muted)}
     .project-catalog{padding-bottom:66px;scroll-margin-top:100px}
     .project-catalog h2{font-size:1.5rem;line-height:1.5;color:var(--navy);letter-spacing:-.03em;font-weight:650;margin-bottom:23px}
-    .catalog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+    .catalog-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
     .catalog-card{display:flex;flex-direction:column;min-width:0;padding:27px 26px 23px;border-radius:24px;background:var(--evidence);color:var(--navy);isolation:isolate}
-    .catalog-aurora{background:#F0F4FA}.catalog-experiment{background:#EDF6FF}
+    .catalog-aurora{background:#F0F4FA}.catalog-experiment{background:#EDF6FF}.catalog-lead{background:#F5F3EC}
     .catalog-copy{min-width:0}.catalog-scope{font-size:.875rem;line-height:1.7;color:var(--muted)}
     .catalog-card h3{font-size:1.625rem;line-height:1.4;font-weight:680;letter-spacing:-.035em;margin-top:10px;text-wrap:pretty}
     .catalog-description{font-size:1rem;line-height:1.7;margin-top:7px;letter-spacing:-.025em;color:var(--navy)}
@@ -530,9 +530,14 @@
       <h2 id="work-title">프로젝트</h2>
       <div class="catalog-grid">
         <a class="catalog-card catalog-loop" href="#crm-loop">
-          <div class="catalog-copy"><p class="catalog-scope">공개 데이터 분석과 캠페인 설계</p><h3>CRM LOOP</h3><p class="catalog-description">666명 캠페인 설계, 별도 Hillstrom 실험</p></div>
+          <div class="catalog-copy"><p class="catalog-scope">공개 데이터 분석과 캠페인 설계</p><h3>CRM LOOP</h3><p class="catalog-description">666명 대상 후보 설계, 실제 발송 없음</p></div>
           <div class="catalog-preview" aria-hidden="true"><div class="catalog-window"><span class="catalog-app-name">CRM LOOP</span><div class="catalog-screen catalog-screen-loop"><img src="assets/crm_loop_app_measurement.png" alt="" width="1356" height="742"></div></div></div>
           <span class="catalog-link-label">프로젝트 보기</span>
+        </a>
+        <a class="catalog-card catalog-lead" href="lead-poc.html">
+          <div class="catalog-copy"><p class="catalog-scope">인턴 경험, 웹 문의 연결 PoC</p><h3>Lead 객체 생성</h3><p class="catalog-description">입력 필드와 Salesforce 저장값 검증</p></div>
+          <div class="catalog-preview" aria-hidden="true"><div class="catalog-window"><span class="catalog-app-name">Salesforce Lead / 검증 화면</span><div class="catalog-screen catalog-screen-lead"><img src="assets/lead_poc_redacted.png" alt="" width="1536" height="1024"></div></div></div>
+          <span class="catalog-link-label">PoC 사례 보기</span>
         </a>
         <a class="catalog-card catalog-aurora" href="#aurora">
           <div class="catalog-copy"><p class="catalog-scope">Salesforce 개발 환경 구현</p><h3>Aurora Owners 360</h3><p class="catalog-description">VOC 이관 규칙 설계와 개발 환경 검증</p></div>
