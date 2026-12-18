@@ -329,6 +329,19 @@
     .catalog-intro{max-width:760px;font-size:.9rem;line-height:1.8;color:var(--muted);margin:0 0 20px}
     .catalog-credentials{display:block;margin-top:6px;color:var(--navy);font-weight:600}
     .project-catalog h2{font-size:1.5rem;line-height:1.5;color:var(--navy);letter-spacing:-.03em;font-weight:650;margin-bottom:10px}
+    .catalog-featured{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);gap:28px;align-items:center;padding:30px;margin:4px 0 24px;background:#EEF3EA;border-radius:22px}
+    .catalog-featured-label{font-size:.78rem;line-height:1.6;color:var(--muted);letter-spacing:.025em}
+    .catalog-featured h3{font-size:1.5rem;line-height:1.4;color:var(--navy);margin:8px 0}
+    .catalog-featured-lead{font-size:1rem;line-height:1.75;color:var(--navy)}
+    .catalog-featured-proof{display:grid;gap:7px;margin:16px 0 0}
+    .catalog-featured-proof>div{display:grid;grid-template-columns:4em 1fr;gap:10px;font-size:.82rem;line-height:1.65}
+    .catalog-featured-proof dt{font-weight:650;color:var(--navy)}
+    .catalog-featured-proof dd{margin:0;color:var(--muted)}
+    .catalog-featured-note{font-size:.75rem;line-height:1.65;color:var(--muted);margin-top:12px}
+    .catalog-featured-link{display:inline-flex;gap:12px;align-items:center;margin-top:12px;font-size:.875rem;font-weight:650;color:var(--navy);text-underline-offset:4px}
+    .catalog-featured-link:hover{text-decoration:underline}
+    .catalog-featured-image{display:block;min-width:0;overflow:hidden;border-radius:12px;background:#fff}
+    .catalog-featured-image img{display:block;width:100%;height:auto}
     .catalog-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
     .catalog-card{display:flex;flex-direction:column;min-width:0;padding:27px 26px 23px;border-radius:24px;background:var(--evidence);color:var(--navy);isolation:isolate}
     .catalog-aurora{background:#F0F4FA}.catalog-experiment{background:#EDF6FF}.catalog-lead{background:#F5F3EC}
@@ -352,7 +365,7 @@
     .catalog-link-label{align-self:flex-start;font-size:.875rem;line-height:1.7;font-weight:550;margin-top:18px;text-underline-offset:5px}
     .catalog-card:hover .catalog-link-label{text-decoration:underline}.catalog-card:focus-visible{outline:3px solid var(--blue);outline-offset:5px}
     @media(max-width:1050px) and (min-width:761px){.catalog-grid{gap:16px}.catalog-card{padding:24px 19px 21px}.catalog-card h3{font-size:1.375rem}.catalog-description{font-size:1rem;min-height:3.4em}.catalog-scope{min-height:3.4em}.catalog-preview{height:140px}}
-    @media(max-width:760px){.cover-heading{padding-top:44px;padding-bottom:39px}.cover-discipline{font-size:.875rem;margin-bottom:14px}.cover-heading h1{font-size:2.75rem;line-height:1.25}.cover-author{font-size:1.25rem;margin-top:17px}.cover-author>span{font-size:1rem}.project-catalog{padding-bottom:46px;scroll-margin-top:86px}.project-catalog h2{font-size:1.25rem;margin-bottom:18px}.catalog-grid{grid-template-columns:1fr;gap:16px}.catalog-card{padding:24px;border-radius:20px}.catalog-card h3{font-size:1.625rem}.catalog-preview{height:auto;margin-top:23px}.catalog-screen{aspect-ratio:2.2}.catalog-screen-aurora img{top:-34%}.catalog-link-label{margin-top:20px}}
+    @media(max-width:760px){.catalog-featured{grid-template-columns:1fr;gap:18px;padding:22px}.catalog-featured-proof>div{grid-template-columns:4em 1fr}.cover-heading{padding-top:44px;padding-bottom:39px}.cover-discipline{font-size:.875rem;margin-bottom:14px}.cover-heading h1{font-size:2.75rem;line-height:1.25}.cover-author{font-size:1.25rem;margin-top:17px}.cover-author>span{font-size:1rem}.project-catalog{padding-bottom:46px;scroll-margin-top:86px}.project-catalog h2{font-size:1.25rem;margin-bottom:18px}.catalog-grid{grid-template-columns:1fr;gap:16px}.catalog-card{padding:24px;border-radius:20px}.catalog-card h3{font-size:1.625rem}.catalog-preview{height:auto;margin-top:23px}.catalog-screen{aspect-ratio:2.2}.catalog-screen-aurora img{top:-34%}.catalog-link-label{margin-top:20px}}
     @media print{.cover-heading{padding-top:25px;padding-bottom:30px}.cover-heading h1{font-size:44px}.project-catalog{padding-bottom:35px}.catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.catalog-card{break-inside:avoid;padding:18px;print-color-adjust:exact;-webkit-print-color-adjust:exact}.catalog-card h3{font-size:20px}.catalog-scope,.catalog-description{font-size:12px}.catalog-preview{height:auto}.catalog-link-label{display:none}}
     /* Cover typography: solid navy, open tracking, one short entrance. */
     .portfolio-cover{--ease-out:cubic-bezier(0.23,1,0.32,1)}
@@ -532,7 +545,24 @@
     <section class="project-catalog wrap" id="work" aria-labelledby="work-title">
       <h2 id="work-title">프로젝트</h2>
       <p class="catalog-intro">캠페인 설계와 측정, Salesforce 데이터 연결, 운영 규칙 구현, 실험 판단을 보여 주는 사례입니다.<span class="catalog-credentials">관련 자격: Marketing Cloud Engagement Administrator / Consultant</span></p>
-      <div class="catalog-grid">
+            <article class="catalog-featured" aria-labelledby="not-sent-feature-title">
+        <div class="catalog-featured-copy">
+          <p class="catalog-featured-label">핵심 사례 / Salesforce Marketing Cloud 운영</p>
+          <h3 id="not-sent-feature-title">Marketing Cloud 미발송 진단</h3>
+          <p class="catalog-featured-lead">예정 수와 실제 발송 수가 다를 때, 고객별 미발송 사유를 확인하고 안전한 후속 조치를 나누는 절차를 설계했습니다.</p>
+          <dl class="catalog-featured-proof">
+            <div><dt>내 역할</dt><dd>미발송 사유 분류와 재발송 전 확인 기준 설계</dd></div>
+            <div><dt>검증</dt><dd>가상 CSV 대상 7행 분류, 자동 재발송 0건</dd></div>
+            <div><dt>범위</dt><dd>보호 유지 4건, 원천·콘텐츠·담당자 확인 각 1건</dd></div>
+          </dl>
+          <p class="catalog-featured-note">가상 데이터 실습입니다. 실제 계정 추출이나 발송은 하지 않았습니다.</p>
+          <a class="catalog-featured-link" href="not-sent.html">진단 절차와 분류 근거 보기 <span aria-hidden="true">↗</span></a>
+        </div>
+        <a class="catalog-featured-image" href="not-sent.html" aria-label="Marketing Cloud 미발송 진단 상세 보기">
+          <img src="https://raw.githubusercontent.com/jhheo51-arch/jhheo51-arch/107be412181cbf39f157fc9b397cebdb0c9c1b35/portfolio/salesforce-mc-crm/assets/sfmc-official-not-sent-20261123-v1/04-not-sent-reason.png" alt="Not Sent 결과 CSV에서 Account Level Opt Out 미발송 사유를 확인하는 공식 화면">
+        </a>
+      </article>
+<div class="catalog-grid">
 <a class="catalog-card catalog-loop" href="#crm-loop">
           <div class="catalog-copy"><p class="catalog-scope">공개 거래 자료 분석 / 캠페인 설계</p><h3>CRM LOOP</h3><p class="catalog-description">대상, 대조군, 90일 관찰 기준 설계</p></div><p class="catalog-proof">근거: 5,812명 분석, 대상 후보 666명. 실제 발송 없음.</p>
           <div class="catalog-preview" aria-hidden="true"><div class="catalog-window"><span class="catalog-app-name">CRM LOOP</span><div class="catalog-screen catalog-screen-loop"><img src="assets/crm_loop_app_measurement.png" alt="" width="1356" height="742"></div></div></div>
