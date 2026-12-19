@@ -520,6 +520,40 @@
     .ab-material-copy a{display:inline-flex;align-items:center;gap:7px;justify-self:start;min-height:44px;color:var(--blue);font-weight:650;text-decoration:underline;text-underline-offset:.2em}
     .ab-material-copy>p.ab-access{font-size:13px;margin:0}
     @media(max-width:680px){.ab-material-grid{grid-template-columns:1fr}.ab-materials{margin-top:36px}}
+  
+    .cover-capabilities{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+    .cover-capabilities a{display:inline-flex;align-items:center;gap:9px;min-height:42px;padding:9px 14px;border:1px solid #dfe4d8;border-radius:999px;background:#fff;color:var(--navy);font-size:.875rem;font-weight:550;line-height:1.5}
+    .cover-capabilities a:before{content:"";width:7px;height:7px;border-radius:50%;background:#718755;flex:0 0 auto}
+    .cover-capabilities a:hover{border-color:var(--blue);color:var(--blue)}
+    .catalog-snapshot{display:grid;gap:6px;margin:16px 0 0;padding:0}
+    .catalog-snapshot>div{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:8px;font-size:.75rem;line-height:1.65}
+    .catalog-snapshot dt{font-weight:650;color:var(--navy)}
+    .catalog-snapshot dd{margin:0;color:var(--muted)}
+    .project-snapshot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:30px 0 38px;border:1px solid #dfe6ed;border-radius:16px;background:#fff}
+    .project-snapshot>div{padding:17px 18px;border-right:1px solid #e4e9ef}
+    .project-snapshot>div:last-child{border-right:0}
+    .project-snapshot dt{font-size:.75rem;font-weight:650;color:var(--blue);margin-bottom:5px}
+    .project-snapshot dd{margin:0;font-size:.875rem;line-height:1.65;color:var(--navy)}
+    .project-deep-dive{margin:45px 0 12px;border-top:1px solid #dce4eb;border-bottom:1px solid #dce4eb}
+    .project-deep-dive>summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px;cursor:pointer;list-style:none;color:var(--navy)}
+    .project-deep-dive>summary::-webkit-details-marker{display:none}
+    .project-deep-dive>summary:after{content:"+";font-size:25px;color:var(--blue);flex:0 0 auto}
+    .project-deep-dive[open]>summary:after{content:"−"}
+    .project-deep-dive-title{display:block;font-size:1rem;font-weight:650}
+    .project-deep-dive-preview{display:block;margin-top:3px;font-size:.875rem;color:var(--muted);line-height:1.7}
+    .project-deep-dive-body{padding:0 0 24px}
+    @media(max-width:760px){
+      .cover-capabilities{gap:8px;margin-top:20px}
+      .cover-capabilities a{font-size:.8rem;min-height:38px;padding:7px 11px}
+      .project-snapshot{grid-template-columns:1fr 1fr;margin:22px 0 28px}
+      .project-snapshot>div{padding:13px;border-bottom:1px solid #e4e9ef}
+      .project-snapshot>div:nth-child(2){border-right:0}
+      .project-snapshot>div:nth-child(3),.project-snapshot>div:nth-child(4){border-bottom:0}
+      .project-snapshot dd{font-size:.8125rem}
+      .project-deep-dive{margin-top:32px}
+      .project-deep-dive>summary{align-items:flex-start;padding:16px 0}
+      .project-deep-dive-preview{max-width:32em}
+    }
   </style>
 </head>
 <body>
@@ -538,6 +572,11 @@
       <p class="cover-discipline">고객과 현장의 기록을 살펴 실행 가능한 CRM 판단으로 연결합니다.</p>
       <h1 class="cover-wordmark" id="hero-title"><span class="sr-only">근거를 다음 행동으로</span><span class="cover-wordmark-visual identity-wordmark" aria-hidden="true">근거를<br>다음 행동으로</span></h1>
       <p class="cover-author">허재혁 <span>CRM 기획과 운영 설계</span></p>
+      <nav class="cover-capabilities" aria-label="핵심 역량과 대표 프로젝트">
+        <a href="#crm-loop">고객군·캠페인 설계</a>
+        <a href="#aurora">Salesforce 운영 규칙 구현</a>
+        <a href="#experiment">실험 분석과 적용 판단</a>
+      </nav>
     </div>
     <section class="project-catalog wrap" id="work" aria-labelledby="work-title">
       <h2 id="work-title">프로젝트</h2>
@@ -561,22 +600,22 @@
       </article>
 <div class="catalog-grid">
 <a class="catalog-card catalog-loop" href="#crm-loop">
-          <div class="catalog-copy"><p class="catalog-scope">공개 거래 자료 분석 / 캠페인 설계</p><h3>CRM LOOP</h3><p class="catalog-description">대상, 대조군, 90일 관찰 기준 설계</p></div><p class="catalog-proof">근거: 5,812명 분석, 대상 후보 666명. 실제 발송 없음.</p>
+          <div class="catalog-copy"><p class="catalog-scope">공개 거래 자료 분석 / 캠페인 설계</p><h3>CRM LOOP</h3><p class="catalog-description">대상, 대조군, 90일 관찰 기준 설계</p></div><dl class="catalog-snapshot"><div><dt>역할</dt><dd>고객군·제외 규칙·대조군 설계</dd></div><div><dt>확인</dt><dd>5,812명 분석, 후보 666명</dd></div><div><dt>범위</dt><dd>공개 자료 기반, 실제 발송 없음</dd></div></dl>
           <div class="catalog-preview"><div class="catalog-window"><span class="catalog-app-name">CRM LOOP</span><div class="catalog-screen catalog-screen-loop"><img src="assets/crm-loop-summary.svg" alt="5,812명 분석에서 666명 후보를 고르고 70 대 30 비교로 90일 재구매를 관찰"></div></div></div>
           <span class="catalog-link-label">프로젝트 보기</span>
         </a>
 <a class="catalog-card catalog-lead" href="lead-poc.html">
-          <div class="catalog-copy"><p class="catalog-scope">인턴 경험 / Salesforce 연계 PoC</p><h3>Lead 생성 PoC</h3><p class="catalog-description">웹 입력 필드 매핑과 저장 결과 확인</p></div><p class="catalog-proof">검증: 테스트 입력으로 Salesforce Lead 생성 확인</p>
+          <div class="catalog-copy"><p class="catalog-scope">인턴 경험 / Salesforce 연계 PoC</p><h3>Lead 생성 PoC</h3><p class="catalog-description">웹 입력 필드 매핑과 저장 결과 확인</p></div><dl class="catalog-snapshot"><div><dt>역할</dt><dd>웹 문의 입력값과 Lead 필드 연결</dd></div><div><dt>확인</dt><dd>시험 제출 후 레코드·저장값 확인</dd></div><div><dt>범위</dt><dd>PoC: 실패·중복·전환율 검증 제외</dd></div></dl>
           <div class="catalog-preview"><div class="catalog-window"><span class="catalog-app-name">Salesforce Lead / 검증 화면</span><div class="catalog-screen catalog-screen-lead"><img src="assets/lead-poc-summary.svg" alt="웹 문의 입력값을 Lead 필드에 연결하고 저장된 레코드를 확인"></div></div></div>
           <span class="catalog-link-label">PoC 사례 보기</span>
         </a>
 <a class="catalog-card catalog-aurora" href="#aurora">
-          <div class="catalog-copy"><p class="catalog-scope">개인 프로젝트 / 가상 고객 Salesforce 실습</p><h3>Aurora Owners 360</h3><p class="catalog-description">안전 VOC 규칙을 기획하고 개발 환경에서 검증</p></div><p class="catalog-proof">검증: 2시간 기한, 중복 이관 방지. Apex 테스트 82/82 통과</p>
+          <div class="catalog-copy"><p class="catalog-scope">개인 프로젝트 / 가상 고객 Salesforce 실습</p><h3>Aurora Owners 360</h3><p class="catalog-description">안전 VOC 규칙을 기획하고 개발 환경에서 검증</p></div><dl class="catalog-snapshot"><div><dt>역할</dt><dd>VOC 규칙 기획과 Flow 구현</dd></div><div><dt>확인</dt><dd>응답 기한·이관 방지, Apex 82/82</dd></div><div><dt>범위</dt><dd>가상 고객, Salesforce 개발 환경</dd></div></dl>
           <div class="catalog-preview"><div class="catalog-window"><span class="catalog-app-name">Aurora Owners 360</span><div class="catalog-screen catalog-screen-aurora"><img src="assets/aurora-summary.svg" alt="안전 VOC에 두 시간 응답 기한과 팀장 이관 규칙을 적용하고 Apex 테스트 82건 통과"></div></div></div>
           <span class="catalog-link-label">프로젝트 보기</span>
         </a>
 <a class="catalog-card catalog-experiment" href="#experiment">
-          <div class="catalog-copy"><p class="catalog-scope">AI 협업 / 합성 데이터 실습</p><h3>CRM A/B Test</h3><p class="catalog-description">완료율과 보호 지표를 보고 확대 보류</p></div><p class="catalog-proof">판단: 개선 폭, 수신 철회, 수용량을 함께 검토</p>
+          <div class="catalog-copy"><p class="catalog-scope">AI 협업 / 합성 데이터 실습</p><h3>CRM A/B Test</h3><p class="catalog-description">완료율과 보호 지표를 보고 확대 보류</p></div><dl class="catalog-snapshot"><div><dt>역할</dt><dd>실험 지표·보호 기준·확대 판단</dd></div><div><dt>확인</dt><dd>완료율 차이 +1.09%p</dd></div><div><dt>범위</dt><dd>교육용 합성 데이터, 확대 보류</dd></div></dl>
           <div class="catalog-preview"><div class="catalog-window"><span class="catalog-app-name">A/B 테스트 작업실 / 가상 예시</span><div class="catalog-screen catalog-screen-tool"><img src="assets/ab-test-summary.svg" alt="합성 데이터 A 9.15%, B 10.24%, 대조군 6.12% 비교 후 전면 확대 보류"></div></div></div>
           <span class="catalog-link-label">프로젝트 보기</span>
         </a>
@@ -606,11 +645,11 @@
       <h3 id="about-credentials">자격증</h3>
       <h4>Salesforce</h4>
       <ul class="about-certifications">
-        <li><span>Salesforce Certified Marketing Cloud Engagement Administrator</span><time datetime="2023-09">2023.09</time></li>
-        <li><span>Salesforce Certified Marketing Cloud Engagement Consultant</span><time datetime="2024-02">2024.02</time></li>
+        <li><span>Salesforce Certified Tableau Desktop Foundations</span><time datetime="2026-12-04">2026.12.04</time></li>
         <li><span>Salesforce Certified Agentforce Specialist</span><time datetime="2025-04">2025.04</time></li>
-        <li><span>Salesforce Certified Tableau Desktop Foundations</span><time datetime="2026-12-04">2026.12.04</time><small>인증번호 8446755</small></li>
         <li><span>Salesforce Certified AI Associate</span><time datetime="2024-12">2024.12</time></li>
+        <li><span>Salesforce Certified Marketing Cloud Engagement Consultant</span><time datetime="2024-02">2024.02</time></li>
+        <li><span>Salesforce Certified Marketing Cloud Engagement Administrator</span><time datetime="2023-09">2023.09</time></li>
       </ul>
       <h4>기타 자격</h4>
       <ul class="about-certifications">
@@ -628,11 +667,11 @@
   <div><dt>문제와 원인</dt><dd>구매가 뜸해진 고객에게 다시 연락할 필요가 있었지만, 발송 뒤 재구매만 세면 원래 돌아올 고객과 메일로 돌아온 고객을 구분하기 어려웠습니다.</dd></div>
   <div><dt>캠페인 설계</dt><dd>고객별 최근 구매일과 구매 빈도를 계산할 수 있어, 고객 ID와 주문 일시가 기록된 UCI Online Retail II를 선택했습니다. 이 자료에서 2011년 12월 1일 기준 이탈 위험 고객 <strong>666명</strong>을 설계 대상으로 선정했습니다. 마케팅 메일 수신에 동의하지 않았거나, 최근 14일 이내에 구매했거나, 발송 횟수 상한에 도달한 고객은 발송 대상에서 제외하도록 설계했습니다. 실제 발송은 없었습니다. <a class="evidence-source" href="https://archive.ics.uci.edu/dataset/502/online%2Bretail%2Bii" target="_blank" rel="noopener noreferrer">UCI 원본 데이터 보기</a></dd></div>
   <div><dt>효과 분석</dt><dd>별도로, Kevin Hillstrom이 2008년에 공개한 이메일 실험 <strong>64,000명</strong>을 분석해 발송군과 미발송군을 비교했습니다. <a class="evidence-source" href="https://blog.minethatdata.com/2008/03/minethatdata-e-mail-analytics-and-data.html" target="_blank" rel="noopener noreferrer">MineThatData 원문 보기</a></dd></div>
-</dl><div class="story-row poc-row" id="lead-poc"><div class="story-copy"><p class="small-label">출발점 / Lead 레코드 생성 PoC</p><h3>화면의 완료 다음에, 레코드가 남는지.</h3><p>웹 문의 입력 항목과 개인정보 동의값을 정리하고 Web-to-Lead로 보낼 값을 Lead 필드에 대응시켰습니다. 시험 문의를 제출한 뒤 Lead 목록과 상세 화면에서 레코드 생성과 저장값을 확인했습니다.</p></div><figure class="story-image poc-visual">
+</dl><dl class="project-snapshot" aria-label="프로젝트 요약"><div><dt>문제</dt><dd>재구매만으로는 캠페인 효과를 구분하기 어려움</dd></div><div><dt>내 역할</dt><dd>대상·제외 규칙·대조군·관측 설계</dd></div><div><dt>근거</dt><dd>5,812명 분석, 이탈 위험 후보 666명</dd></div><div><dt>범위</dt><dd>공개 데이터 설계, 실제 발송 없음</dd></div></dl><div class="story-row poc-row" id="lead-poc"><div class="story-copy"><p class="small-label">출발점 / Lead 레코드 생성 PoC</p><h3>화면의 완료 다음에, 레코드가 남는지.</h3><p>웹 문의 입력 항목과 개인정보 동의값을 정리하고 Web-to-Lead로 보낼 값을 Lead 필드에 대응시켰습니다. 시험 문의를 제출한 뒤 Lead 목록과 상세 화면에서 레코드 생성과 저장값을 확인했습니다.</p></div><figure class="story-image poc-visual">
   <img src="assets/lead_poc_redacted.png" width="850" height="531" loading="lazy" decoding="async" alt="시험 문의로 생성된 Salesforce Lead 상세 화면. 주소창, 레코드 ID와 사람 이름은 가림 처리했습니다.">
   <figcaption>웹 문의 시험 제출 후 생성된 Salesforce Lead 상세 화면입니다. 기존 PM 사례 자료 10쪽의 캡처에서 주소창, 레코드 ID와 이름을 가렸습니다. <a href="assets/lead_poc_redacted.png" target="_blank" rel="noopener noreferrer">가림 처리된 전체 화면 보기</a></figcaption>
 </figure></div><div class="chapter-pause"><p class="small-label">대상 선정 / UCI 구매 데이터</p><h3>구매가 뜸해졌지만, 돌아올 가능성이 남은 고객부터.</h3><p>구매 시점과 빈도로 고객군을 나누고, 이탈 위험 고객을 첫 시험 대상으로 골랐습니다.</p><div class="metric-line"><div><strong>5,812<span>명</span></strong><small>분석 고객</small></div><div><strong>666<span>명</span></strong><small>캠페인 설계 대상</small></div><div><strong>90<span>일</span></strong><small>계획한 재구매 관측 기간</small></div></div></div>
-<div class="image-chapter"><div class="story-heading"><p class="small-label">효과 측정 / 별도의 Hillstrom 공개 실험</p><h3>방문을 늘리는 메일과, 이익을 남기는 발송은 다릅니다.</h3><p>고객군별 효과와 발송 비용을 함께 보고, 전원 발송을 당연한 답으로 두지 않았습니다.</p></div><div class="crm-app-visual"><figure class="story-image "><div class="mockup-stage mockup-crm"><div class="mockup-device"><div class="app-window">
+<details class="project-deep-dive"><summary><span><span class="project-deep-dive-title">세부 분석과 실행 설계 보기</span><span class="project-deep-dive-preview">Hillstrom 공개 실험의 고객군별 효과와 가정 이익, Marketing Cloud Journey 계획</span></span></summary><div class="project-deep-dive-body"><div class="image-chapter"><div class="story-heading"><p class="small-label">효과 측정 / 별도의 Hillstrom 공개 실험</p><h3>방문을 늘리는 메일과, 이익을 남기는 발송은 다릅니다.</h3><p>고객군별 효과와 발송 비용을 함께 보고, 전원 발송을 당연한 답으로 두지 않았습니다.</p></div><div class="crm-app-visual"><figure class="story-image "><div class="mockup-stage mockup-crm"><div class="mockup-device"><div class="app-window">
       <div class="window-chrome" aria-hidden="true"><span class="window-controls"><i></i><i></i><i></i></span><span class="window-title">CRM LOOP</span><span class="window-context">CAMPAIGN MEASUREMENT</span></div>
       <div class="screen-crop" style="--crop-ratio:1104/670;--source-width:122.826087%;--source-left:-22.826087%;--source-top:-10.746269%"><img src="assets/crm_loop_app_measurement.png" alt="CRM LOOP 측정 앱, 여성 상품 안내 탭(+4.52%p). 본문의 남성 상품 안내 분석값과 다른 비교입니다." width="1356" height="742" loading="lazy" decoding="async"></div>
     </div></div></div><figcaption>CRM LOOP 앱의 Hillstrom 측정 화면. 두 탭은 메일에 소개한 상품군을 전환합니다.</figcaption></figure><div class="crm-app-reading"><h4>방문률과 구매율의 차이</h4><p>여성 상품 메일 발송군과 미발송군의 2주 비교</p><dl><div><dt>방문률</dt><dd>+4.52%p</dd></div><div><dt>구매율</dt><dd>+0.31%p</dd></div></dl><p>발송 범위를 정할 때는 구매 효과와 발송 비용을 함께 봤습니다.</p></div></div><figure class="story-image native-report" id="hillstrom-native-chart"><div class="report-card hillstrom-report">
@@ -677,7 +716,7 @@
 </div></section>
   </div>
 </div><figcaption class="hillstrom-notes"><span>Hillstrom(2008) 공개 이메일 실험 64,000명, 2주 관찰. <a href="https://github.com/jhheo51-arch/crm-loop/blob/main/docs/CAMPAIGN-MEASUREMENT.md" target="_blank" rel="noopener noreferrer">분석 및 수치 출처</a></span><span>이익은 마진율 30%, 발송 1통당 $0.05, 쿠폰 미사용을 가정한 값입니다. 666명은 별도 캠페인의 설계 대상입니다.</span></figcaption></figure></div>
-<div class="journey-editorial"><div><p class="small-label">실행 설계 / MC Journey 설정안</p><h3>비교할 고객을 남기고,<br>보호할 고객은 제외합니다.</h3></div><ol class="journey-steps" aria-label="캠페인 계획"><li><strong>발송 자격 확인</strong><p>수신 동의, 최근 14일 구매, 발송 횟수 상한을 확인합니다.</p></li><li><strong>70% / 30% 무작위 배정</strong><p>70%에 쿠폰 없이 첫 메일을 보내고, 30%는 미발송군으로 남깁니다.</p></li><li><strong>90일 재구매 관측</strong><p>두 군을 같은 기간 관측하고, 구매 고객은 후속 발송을 중단합니다.</p></li></ol></div><aside class="project-resources" aria-labelledby="resources-title-1"><header class="resources-heading"><h3 id="resources-title-1">프로젝트 Q&amp;A</h3></header><details class="source-details"><summary><span class="faq-question">Lead 레코드 생성 PoC에서 어디까지 확인했나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="details-body"><p>웹 문의 입력값을 Lead 필드에 연결하고, 시험 제출 뒤 레코드 생성과 저장값을 확인했습니다. 실패와 중복 처리, 전환율은 검증 범위 밖이었습니다.</p><div class="source-links"><a href="assets/lead_poc_redacted.png" target="_blank" rel="noopener noreferrer">가림 처리된 Lead 증빙 <span aria-hidden="true">↗</span></a></div></div></details><details class="source-details"><summary><span class="faq-question">공개 이메일 실험에서 어떤 효과를 확인했나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="details-body"><p>Hillstrom 공개 실험 64,000명에서 남성 상품 소개 메일은 미발송군보다 2주 방문률이 +7.66%p, 구매율이 +0.68%p 높았습니다.</p><p>666명은 UCI 데이터로 설계한 별도 캠페인의 후보입니다. 발송 자격은 추가 확인이 필요하며 실제 발송은 없었습니다.</p><div class="source-links"><a href="https://github.com/jhheo51-arch/crm-loop/blob/main/docs/CUSTOMER-VALUE.md" target="_blank" rel="noopener noreferrer">고객 가치 분석 ↗</a><a href="https://github.com/jhheo51-arch/crm-loop/blob/main/docs/CAMPAIGN-MEASUREMENT.md" target="_blank" rel="noopener noreferrer">효과 측정 설계 ↗</a><a href="https://github.com/jhheo51-arch/crm-loop/blob/main/docs/JOURNEY.md" target="_blank" rel="noopener noreferrer">Journey 설계 ↗</a><a href="https://github.com/jhheo51-arch/crm-loop/blob/main/docs/CAMPAIGN-BRIEF.md" target="_blank" rel="noopener noreferrer">캠페인 브리프 ↗</a></div></div></details><details class="source-details"><summary><span class="faq-question">발송 범위는 어떻게 비교했고, 실제 실행은 어디까지 했나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+<div class="journey-editorial"><div><p class="small-label">실행 설계 / MC Journey 설정안</p><h3>비교할 고객을 남기고,<br>보호할 고객은 제외합니다.</h3></div><ol class="journey-steps" aria-label="캠페인 계획"><li><strong>발송 자격 확인</strong><p>수신 동의, 최근 14일 구매, 발송 횟수 상한을 확인합니다.</p></li><li><strong>70% / 30% 무작위 배정</strong><p>70%에 쿠폰 없이 첫 메일을 보내고, 30%는 미발송군으로 남깁니다.</p></li><li><strong>90일 재구매 관측</strong><p>두 군을 같은 기간 관측하고, 구매 고객은 후속 발송을 중단합니다.</p></li></ol></div></details><aside class="project-resources" aria-labelledby="resources-title-1"><header class="resources-heading"><h3 id="resources-title-1">프로젝트 Q&amp;A</h3></header><details class="source-details"><summary><span class="faq-question">Lead 레코드 생성 PoC에서 어디까지 확인했나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="details-body"><p>웹 문의 입력값을 Lead 필드에 연결하고, 시험 제출 뒤 레코드 생성과 저장값을 확인했습니다. 실패와 중복 처리, 전환율은 검증 범위 밖이었습니다.</p><div class="source-links"><a href="assets/lead_poc_redacted.png" target="_blank" rel="noopener noreferrer">가림 처리된 Lead 증빙 <span aria-hidden="true">↗</span></a></div></div></details><details class="source-details"><summary><span class="faq-question">공개 이메일 실험에서 어떤 효과를 확인했나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="details-body"><p>Hillstrom 공개 실험 64,000명에서 남성 상품 소개 메일은 미발송군보다 2주 방문률이 +7.66%p, 구매율이 +0.68%p 높았습니다.</p><p>666명은 UCI 데이터로 설계한 별도 캠페인의 후보입니다. 발송 자격은 추가 확인이 필요하며 실제 발송은 없었습니다.</p><div class="source-links"><a href="https://github.com/jhheo51-arch/crm-loop/blob/main/docs/CUSTOMER-VALUE.md" target="_blank" rel="noopener noreferrer">고객 가치 분석 ↗</a><a href="https://github.com/jhheo51-arch/crm-loop/blob/main/docs/CAMPAIGN-MEASUREMENT.md" target="_blank" rel="noopener noreferrer">효과 측정 설계 ↗</a><a href="https://github.com/jhheo51-arch/crm-loop/blob/main/docs/JOURNEY.md" target="_blank" rel="noopener noreferrer">Journey 설계 ↗</a><a href="https://github.com/jhheo51-arch/crm-loop/blob/main/docs/CAMPAIGN-BRIEF.md" target="_blank" rel="noopener noreferrer">캠페인 브리프 ↗</a></div></div></details><details class="source-details"><summary><span class="faq-question">발송 범위는 어떻게 비교했고, 실제 실행은 어디까지 했나요?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
 <div class="details-body scope-evidence">
   <div>
     <h4>CRM LOOP 앱에서 발송 범위를 비교했습니다</h4>
@@ -694,7 +733,7 @@
       <span class="chapter-ordinal" aria-hidden="true">02</span>
       <div class="masthead-copy"><p class="masthead-kicker">PROJECT 02</p><h2 id="chapter-name-aurora">Aurora Owners 360</h2><p>고객 기록을 상담의 실행 규칙으로</p></div>
       <div class="masthead-side"><a href="https://github.com/jhheo51-arch/aurora-owners-360" target="_blank" rel="noopener noreferrer"><svg class="github-mark" aria-hidden="true" focusable="false" fill="currentColor" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/></svg><span>프로젝트 저장소</span></a></div>
-    </div></div><div class="wrap"><p class="scope">가상 고객을 사용한 Salesforce 개발 환경, AI 협업 구현</p><h3 class="chapter-title">안전 VOC 이관 규칙을 설계하고 검증했습니다.</h3><p class="chapter-lead">가상의 고객센터에서는 안전 문의에 응답 기한이나 담당자가 빠지면 우선 처리하기 어려웠습니다. 제가 PRD에서 표준 Case를 쓰고 차주와 차량을 연결한 뒤, 안전 문의의 이관 조건과 완료 기준을 정했습니다. Claude Code와 구현한 뒤 Salesforce 개발 환경에서 예상 동작과 조회 결과를 대조했습니다.</p><div class="rule-strip"><div class="rule-item"><small>T4 / 기한</small><strong>생성 +2시간</strong><p>안전 결함의 기한을 자동 설정</p></div><div class="rule-item"><small>T4 / 이관</small><strong>팀장에게 먼저</strong><p>유효한 담당자와 사유 확인</p></div><div class="rule-item"><small>T3 / 재저장</small><strong>이관 유지</strong><p>중복 이관 방지</p></div><div class="rule-item"><small>T8 / 정보 부족</small><strong>생성 0건</strong><p>팀장 정보 없으면 저장 차단</p></div></div><p class="quiet-note">Salesforce 개발 환경의 수용 테스트 결과입니다. +2시간은 응답 기한 설정값입니다.</p><div class="feature-screen"><figure class="story-image "><div class="mockup-stage mockup-aurora"><div class="mockup-device"><div class="app-window">
+    </div></div><div class="wrap"><p class="scope">가상 고객을 사용한 Salesforce 개발 환경, AI 협업 구현</p><h3 class="chapter-title">안전 VOC 이관 규칙을 설계하고 검증했습니다.</h3><p class="chapter-lead">가상의 고객센터에서는 안전 문의에 응답 기한이나 담당자가 빠지면 우선 처리하기 어려웠습니다. 제가 PRD에서 표준 Case를 쓰고 차주와 차량을 연결한 뒤, 안전 문의의 이관 조건과 완료 기준을 정했습니다. Claude Code와 구현한 뒤 Salesforce 개발 환경에서 예상 동작과 조회 결과를 대조했습니다.</p><dl class="project-snapshot" aria-label="프로젝트 요약"><div><dt>문제</dt><dd>안전 문의의 우선 처리와 이관 기준이 필요</dd></div><div><dt>내 역할</dt><dd>사례 규칙 설계와 Salesforce Flow 구현</dd></div><div><dt>근거</dt><dd>응답 기한·중복 이관 확인, Apex 테스트 82/82</dd></div><div><dt>범위</dt><dd>가상 고객, 개발 환경 수용 테스트</dd></div></dl><div class="rule-strip"><div class="rule-item"><small>T4 / 기한</small><strong>생성 +2시간</strong><p>안전 결함의 기한을 자동 설정</p></div><div class="rule-item"><small>T4 / 이관</small><strong>팀장에게 먼저</strong><p>유효한 담당자와 사유 확인</p></div><div class="rule-item"><small>T3 / 재저장</small><strong>이관 유지</strong><p>중복 이관 방지</p></div><div class="rule-item"><small>T8 / 정보 부족</small><strong>생성 0건</strong><p>팀장 정보 없으면 저장 차단</p></div></div><p class="quiet-note">Salesforce 개발 환경의 수용 테스트 결과입니다. +2시간은 응답 기한 설정값입니다.</p><div class="feature-screen"><figure class="story-image "><div class="mockup-stage mockup-aurora"><div class="mockup-device"><div class="app-window">
       <div class="window-chrome" aria-hidden="true"><span class="window-controls"><i></i><i></i><i></i></span><span class="window-title">Aurora Owners 360</span><span class="window-context">VOC / CASE</span></div>
       <div class="screen-crop" style="--crop-ratio:1502/522;--source-width:102.263648%;--source-left:-1.065246%;--source-top:-27.586207%"><img src="assets/aurora_voc_record.jpg" alt="VOC-C 시연 화면, T3, T4, T8 수용 테스트와 별도의 시연 기록입니다." width="1536" height="674" loading="lazy" decoding="async"></div>
     </div></div></div><figcaption>VOC-C 시연 화면, T3, T4, T8 수용 테스트와 별도의 시연 기록입니다.</figcaption></figure></div>
@@ -717,7 +756,7 @@
       <span class="chapter-ordinal" aria-hidden="true">03</span>
       <div class="masthead-copy"><p class="masthead-kicker">PROJECT 03</p><h2 id="chapter-name-experiment">CRM A/B Test</h2><p>실험의 결과와 적용 판단</p></div>
       <div class="masthead-side"><a href="https://github.com/jhheo51-arch/jhheo51-arch/tree/main/portfolio/salesforce-mc-crm/service_revisit_demo" target="_blank" rel="noopener noreferrer"><svg class="github-mark" aria-hidden="true" focusable="false" fill="currentColor" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/></svg><span>합성 실습 저장소</span></a></div>
-    </div></div><div class="wrap"><p class="scope">AI와 함께한 교육용 합성 실습</p><h3 class="chapter-title">방문 완료율이 높아도 전면 적용을 보류했습니다.</h3><p class="chapter-lead experiment-lead"><span>합성 실습에서 예약 편의안의 28일 방문 완료율은 차량 관리 필요성 안내보다 <strong>1.09%p</strong> 높았습니다.</span><span>개선 폭과 수신 철회 위험이 기준을 충족하는지 불확실했고, 수용량과 비용도 확인되지 않아 전면 적용을 보류했습니다.</span></p><div class="feature-screen ab-screen"><figure class="story-image native-report" id="revisit-native-chart"><div class="report-card revisit-report">
+    </div></div><div class="wrap"><p class="scope">AI와 함께한 교육용 합성 실습</p><h3 class="chapter-title">방문 완료율이 높아도 전면 적용을 보류했습니다.</h3><p class="chapter-lead experiment-lead"><span>합성 실습에서 예약 편의안의 28일 방문 완료율은 차량 관리 필요성 안내보다 <strong>1.09%p</strong> 높았습니다.</span><span>개선 폭과 수신 철회 위험이 기준을 충족하는지 불확실했고, 수용량과 비용도 확인되지 않아 전면 적용을 보류했습니다.</span></p><dl class="project-snapshot" aria-label="프로젝트 요약"><div><dt>문제</dt><dd>완료율 개선이 실제 확대 가치인지 판단</dd></div><div><dt>내 역할</dt><dd>비교 지표·보호 지표·적용 기준 설계</dd></div><div><dt>근거</dt><dd>28일 방문 완료율 차이 +1.09%p</dd></div><div><dt>범위</dt><dd>교육용 합성 데이터, 전면 적용 보류</dd></div></dl><div class="feature-screen ab-screen"><figure class="story-image native-report" id="revisit-native-chart"><div class="report-card revisit-report">
   <h4 class="report-title">안내 방식별 28일 방문 완료율</h4>
   <p class="report-subtitle revisit-subtitle">AI 협업 합성 실습 | 적격 차주 46,621명 | 배정 후 28일 서비스 방문 완료</p>
   <div class="completion-donut-display">
