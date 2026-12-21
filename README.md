@@ -36,7 +36,7 @@
     <tr>
       <td>
         <strong>고객 경험과 CRM</strong><br>
-        <a href="https://github.com/jhheo51-arch/salesforce-arch">현대오토에버</a> &ensp;
+        <a href="https://github.com/jhheo51-arch/salesforce-arch">salesforce-arch</a> &ensp;
         <a href="https://github.com/jhheo51-arch/aurora-owners-360/blob/main/docs/CASE-SAFETY-VOC.md" aria-label="Aurora Owners 360">Aurora&nbsp;Owners&nbsp;360</a> &ensp;
         <a href="https://github.com/jhheo51-arch/VoC-Lens" aria-label="VoC Lens">VoC&nbsp;Lens</a> &ensp;
         <a href="https://jhheo51-arch.github.io/jhheo51-arch/lead-poc.html" aria-label="Lead 객체 생성 PoC">Lead&nbsp;객&#8288;체&nbsp;생&#8288;성&nbsp;PoC</a> &ensp;
@@ -70,7 +70,7 @@
         <a href="https://github.com/jhheo51-arch/jhheo51-arch/blob/main/portfolio/salesforce-mc-crm/service_revisit_demo/README.md" aria-label="A/B 합성 실습">A&#8288;/&#8288;B&nbsp;합&#8288;성&nbsp;실&#8288;습</a> &ensp;
         <a href="https://github.com/jhheo51-arch/irp-growth-radar" aria-label="IRP 계좌 성장 레이더">IRP&nbsp;계&#8288;좌&nbsp;성&#8288;장&nbsp;레&#8288;이&#8288;더</a> &ensp;
         <a href="https://mood-radar.vercel.app/?v=pey3E47eSc8&amp;t=150" aria-label="Mood - radar">Mood&nbsp;&#8288;-&#8288;&nbsp;radar</a><br>
-        <sub>SQL Study Room은 현대오토에버 저장소 안의 가상 데이터 SQL, SOQL과 Apex 개인 학습실입니다.</sub>
+        <sub>SQL Study Room은 salesforce-arch 저장소 안의 가상 데이터 SQL, SOQL과 Apex 개인 학습실입니다.</sub>
       </td>
     </tr>
   </tbody>
