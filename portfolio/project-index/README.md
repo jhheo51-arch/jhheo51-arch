@@ -6,6 +6,7 @@
 |---|---|---|
 | CRM | [웹 포트폴리오 안내](../salesforce-mc-crm/README.md#웹-포트폴리오) | 대표 프로젝트와 Not Sent 합성 자료 검증, 배포 산출물 |
 | Salesforce | [Salesforce CRM & Platform](https://github.com/jhheo51-arch/salesforce-arch) | 발송 전 검증, 시승 명단 대조, 법인별 변경 영향 검사와 Developer Edition 근거 |
+| Salesforce SI | [Salesforce GTM & AI Adoption](https://github.com/jhheo51-arch/salesforce-gtm) | B2B Discovery, CRM 인계, Salesforce 데모와 마케팅 자동화를 잇는 제안 및 도입 시나리오. Developer Edition 실행 근거와 Slack 부분 검증을 구분 |
 | Salesforce | [Aurora Owners 360](https://github.com/jhheo51-arch/aurora-owners-360) | 가상 고객센터의 기록 연결과 안전 VOC 이관 규칙 |
 | CRM PoC | [Lead 입력 연계](https://jhheo51-arch.github.io/jhheo51-arch/lead-poc.html) | 웹 입력을 Salesforce Lead로 연결한 흐름과 확인 범위 |
 | CRM 마케팅 | [CRM LOOP](https://github.com/jhheo51-arch/crm-loop) | 공개 거래 자료의 대상 선정과 미발송 비교군 설계 |
