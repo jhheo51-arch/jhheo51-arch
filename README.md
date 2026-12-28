@@ -4,7 +4,7 @@
 
 마케팅에서 시작한 관심을 이해관계, 시스템과 운영의 문제로 넓혀 왔습니다.
 
-> **[jaehyeokheo.com](https://jaehyeokheo.com/)** | **[웹 포트폴리오](https://jhheo51-arch.github.io/jhheo51-arch/)** | **[커리어 플로우](https://jhheo51-arch.github.io/jhheo51-arch/career-flow.html)** | **[Salesforce Library](https://jhheo51-arch.github.io/salesforce-arch/docs/intro/)**
+> **[jaehyeokheo.com](https://jaehyeokheo.com/)** | **[웹 포트폴리오](https://jhheo51-arch.github.io/jhheo51-arch/)** | **[커리어 플로우](https://jhheo51-arch.github.io/jhheo51-arch/career-flow.html)** | **[Salesforce CRM & Platform](https://github.com/jhheo51-arch/salesforce-arch)**
 
 **1. 시장과 고객:** 경영학 마케팅 트랙, 고객 가치와 시장 흐름 탐구<br>
 **2. 관계와 맥락:** 정치외교학 복수전공, 이해관계자 관점 연구<br>
@@ -12,22 +12,23 @@
 **4. 고객 연결:** 인턴 경험, 웹 입력을 Salesforce Lead로 연결한 PoC<br>
 **5. 제작과 실험:** 서비스와 CRM, 운영 도구, 콘텐츠와 데이터 실험
 
+**작업 목록 기준:** 아래 지도는 분야별 대표 작업을 소개합니다. 기획안, 보관본과 독립 저장소는 집계 단위가 달라 프로젝트 개수와 저장소 개수를 같은 수치로 표시하지 않습니다. 현재 공개 자료는 [공개 작업 목록](portfolio/project-index/README.md)과 각 저장소의 README에서 확인할 수 있습니다.
+
 **일하는 방식:** 막힌 지점을 찾고 성공 기준을 세웁니다. 기록과 운영 조건으로 가설을 좁혀 작게 시험하고, 다음 행동과 멈출 기준을 함께 남깁니다.
 
-**문제 정의, 가설 설정, 반례 탐색, 검증, 판단**
+**문제 정의 → 가설 → 반례 탐색 → 검증 → 판단**
 
-## 직무별로 먼저 볼 프로젝트
+## 작업 지도
 
-| 지원 분야 | 먼저 볼 작업 | 확인할 내용 |
-|---|---|---|
-| Salesforce CRM / Platform | [Salesforce CRM & Platform](https://github.com/jhheo51-arch/salesforce-arch), [Aurora Owners 360](https://github.com/jhheo51-arch/aurora-owners-360), [Lead PoC](https://jhheo51-arch.github.io/jhheo51-arch/lead-poc.html) | Salesforce Developer Edition에서 확인한 CRM 운영 검증, Flow, Apex, LWC, Agentforce 구현 근거와 웹 입력 연계 |
-| PreSales / SI delivery | [Workflow Atlas](https://github.com/jhheo51-arch/workflow-atlas-public), [Claim Relay](https://github.com/jhheo51-arch/claim-relay), [임원 보고 에이전트](https://github.com/jhheo51-arch/exec-brief-agent) | 요구사항과 RFP를 검수 기준으로 바꾸고, 시제품과 검증 결과를 이해관계자에게 설명하는 흐름 |
-| CRM Marketing / AI Adoption | [CRM LOOP](https://github.com/jhheo51-arch/crm-loop), [SFMC 미발송 독학](./portfolio/salesforce-mc-crm/MC_과제_공개요약_20261118_v1.md), [Trend to Trust](https://github.com/jhheo51-arch/trend-to-trust) | 고객군과 미발송 비교군 설계, 캠페인 판단, 반응을 다음 콘텐츠 수정에 반영하는 방법 |
+| 분야 | 대표 프로젝트와 확인할 내용 |
+|---|---|
+| **서비스와 콘텐츠** | [NEXT CUP](https://github.com/jhheo51-arch/next-cup-ai-portfolio) · [MEMOIVE](https://github.com/jhheo51-arch/memoive/blob/main/docs/CASE-RETURN-TO-RECORD.md) · [새록이](https://github.com/jhheo51-arch/saeroki) · [Trend to Trust](https://github.com/jhheo51-arch/trend-to-trust) · [TOBE a Native Speaker](https://github.com/jhheo51-arch/tobe_a_native_speaker) · [PRX-917](https://github.com/jhheo51-arch/PRX-917) · [VISION](https://vision-delta-hazel.vercel.app/) |
+| **고객 경험과 CRM** | [Salesforce CRM & Platform](https://github.com/jhheo51-arch/salesforce-arch) · [Aurora Owners 360](https://github.com/jhheo51-arch/aurora-owners-360) · [VoC Lens](https://github.com/jhheo51-arch/VoC-Lens) · [Lead PoC](https://jhheo51-arch.github.io/jhheo51-arch/lead-poc.html) · [헤이딜러 CX](https://github.com/jhheo51-arch/heydealer-cx) · [CRM 웹 포트폴리오](https://jhheo51-arch.github.io/jhheo51-arch/) |
+| **운영 설계** | [셀러 레디 보드](https://github.com/jhheo51-arch/baemin-store-seller-ready-board) · [임원 보고 에이전트](https://github.com/jhheo51-arch/exec-brief-agent) · [Claim Relay](https://github.com/jhheo51-arch/claim-relay) · [OptiMesh 사례](portfolio/optimesh/CASE-APPROVAL-RECOVERY-20261123-v1.md) · [권역별 운영 실험 보드](https://github.com/jhheo51-arch/regional-ops-experiment-board) · [Morning Brief](https://github.com/jhheo51-arch/morning-brief) · [Workflow Atlas](https://github.com/jhheo51-arch/workflow-atlas-public) · [1페이지 보고 스킬](https://github.com/jhheo51-arch/workflow-atlas-public/blob/main/skills/one-page-brief/SKILL.md) ([Salesforce 사례 PDF](skills/one-page-brief/examples/aurora-safety-voc-one-page-20261126-v2.pdf)) · [RFP 작성·대응 스킬](https://github.com/jhheo51-arch/workflow-atlas-public/blob/main/skills/rfp/SKILL.md) · [SFMC 미발송 독학](portfolio/salesforce-mc-crm/MC_과제_공개요약_20261118_v1.md) |
+| **데이터와 실험** | [SQL Study Room 자료](https://github.com/jhheo51-arch/salesforce-arch/tree/master/crm-sql-lab/learning-room) ([교재](https://github.com/jhheo51-arch/salesforce-arch/tree/master/crm-sql-lab)) · [A/B Test](https://github.com/jhheo51-arch/AB-Test) · [여의도 유동인구 분석](https://github.com/jhheo51-arch/yeouido-footfall) · [CRM LOOP](https://github.com/jhheo51-arch/crm-loop) · [정기 점검 재방문 합성 실습](portfolio/salesforce-mc-crm/service_revisit_demo/README.md) · [IRP 계좌 성장 레이더](https://github.com/jhheo51-arch/irp-growth-radar) |
 
-Salesforce GTM 통합 사례는 실제 Developer Edition과 Slack 연동, 가이드북 및 인수 검증을 마친 뒤 공개 작업 목록에 추가할 예정입니다.
+Workflow Atlas는 Codex와 Claude Code에서 쓰는 작업 스킬 모음입니다. SFMC 미발송 독학과 재방문 실습은 공개 자료와 합성 입력을 사용한 판단 기준 사례입니다. SQL Study Room은 Salesforce-Arch 저장소 안에서 가상 데이터로 SQL, SOQL과 Apex를 연습하는 자료입니다.
 
-## 전체 프로젝트와 지원 자료
+더 많은 프로젝트는 [공개 작업 목록](./portfolio/project-index/README.md), 지원 자료는 [직무별 이력서와 포트폴리오](./portfolio/other-roles/README.md)에서 확인할 수 있습니다.
 
-다른 서비스, CX, 데이터와 운영 작업은 [공개 작업 목록](./portfolio/project-index/README.md)에서 분야별로 확인할 수 있습니다. [직무별 이력서와 포트폴리오](./portfolio/other-roles/README.md)에는 지원 방향별 자료를 모았습니다.
-
-프로젝트의 공개 데이터, 합성 입력과 실제 사용자 효과는 각 저장소의 검증 범위와 한계를 기준으로 봐 주세요.
+[![지금까지 자란 새록이 묘목](https://raw.githubusercontent.com/jhheo51-arch/saeroki/main/assets/saeroki-tree.svg)](https://github.com/jhheo51-arch/saeroki)
