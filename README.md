@@ -18,6 +18,18 @@
 
 **문제 정의 → 가설 → 반례 탐색 → 검증 → 판단**
 
+<!-- featured:start -->
+## 대표 프로젝트
+
+| 프로젝트 | 질문 | 내용 | 바로가기 |
+|---|---|---|---|
+| **CRM LOOP** | 다시 올 고객을 어떻게 찾을까? | 공개 거래 기록에서 고객 후보를 찾고, 이메일이 재구매에 미치는 영향을 비교할 실험을 설계했습니다. | [사례 자세히 보기](https://jaehyeokheo.com/crm-loop) · [GitHub](https://github.com/jhheo51-arch/crm-loop) |
+| **Aurora Owners 360** | 차량의 안전 문의는 어디로 이어질까? | 차량과 보증 기록을 연결해 안전 문의를 전달하는 가상 전기차 고객센터입니다. | [문의 처리 사례 보기](https://jaehyeokheo.com/aurora-owners-360) · [GitHub](https://github.com/jhheo51-arch/aurora-owners-360) |
+| **새록이** | 오늘은 어떤 열매를 열어볼까? | 추천, 기획, 분석과 학습을 돕는 작은 도구를 한 그루에 모았습니다. | [새록이 프로젝트 보기](https://jaehyeokheo.com/saeroki) · [GitHub](https://github.com/jhheo51-arch/saeroki) |
+| **Salesforce CRM & Platform** | 발송 직전, 무엇을 다시 확인해야 할까? | 가상 고객 자료로 발송 조건을 점검하고, 시승 안내 명단과 법인별 규칙을 대조합니다. | [프로젝트 보기](https://jhheo51-arch.github.io/salesforce-arch/) · [GitHub](https://github.com/jhheo51-arch/salesforce-arch) |
+| **AB Test 전자책 · Journey Lab** | 어떤 조건이면 캠페인을 확대할까? | 전자책으로 판단 기준을 읽고 Journey Lab에서 실험 결과와 확대 조건을 확인합니다. | [Journey Lab 열기](https://jaehyeokheo.com/ab-test) · [GitHub](https://github.com/jhheo51-arch/AB-Test) |
+<!-- featured:end -->
+
 ## 작업 지도
 
 | 분야 | 대표 프로젝트와 확인할 내용 |
